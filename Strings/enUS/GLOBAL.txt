@@ -292,7 +292,9 @@ GLOBAL_KEYWORD_BACON_TRINKET_TEXT	A powerful bonus that can be bought on a speci
 GLOBAL_KEYWORD_BACON_DISCOUNTED	Discounted
 GLOBAL_KEYWORD_BACON_DISCOUNTED_TEXT	This Trinket costs (1) less than usual.
 GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS	Bonus Keywords
-GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS_TEXT	Taunt, Divine Shield, Reborn, Venomous, Windfury, Stealth
+GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS_TEXT	Taunt, Divine Shield, Reborn, Venomous, Windfury, Resilient
+GLOBAL_KEYWORD_BACON_RESILIENT	Resilient
+GLOBAL_KEYWORD_BACON_RESILIENT_TEXT	Takes half damage when attacked.
 GLOBAL_KEYWORD_BATTLECRY_TEXT_MERC	Does something when played from your hand or summoned by a Merc.
 GLOBAL_KEYWORD_CHARGE	Charge
 GLOBAL_KEYWORD_CHARGE_TEXT	Can attack immediately.
@@ -813,6 +815,7 @@ GLOBAL_ERROR_CURRENCY_INVALID	Client attempted to use an invalid currency to mak
 GLOBAL_ERROR_NETWORK_TITLE	NETWORK ERROR
 GLOBAL_ERROR_NETWORK_GENERIC	There was an internal network error.
 GLOBAL_ERROR_NETWORK_LOGIN_FAILURE	The game was unable to log you in through the Blizzard services. Please wait a few minutes and try again.
+GLOBAL_ERROR_AGE_SIGNALS_REQUIRED	Hearthstone needs your age range to log you in. Share or confirm your age on this device, then tap to try again.
 GLOBAL_ERROR_NETWORK_UTIL_TIMEOUT	Your game timed out as it was requesting data from the Hearthstone utility service. Please relaunch Hearthstone to reconnect.
 GLOBAL_MOBILE_ERROR_NETWORK_UTIL_TIMEOUT	Your connection timed out as it was requesting data from the Hearthstone servers.
 GLOBAL_ERROR_NETWORK_DISCONNECT	You were disconnected from the Blizzard services. Please relaunch Hearthstone to reconnect.
@@ -1076,6 +1079,7 @@ GLOBAL_ADDFRIEND_ERROR_ALREADY_FRIEND	That person is already your friend.
 GLOBAL_ADDFRIEND_ERROR_MALFORMED	You must enter an email address or Battle Tag.
 GLOBAL_ADDFRIEND_INSTRUCTION_CN	Enter a BattleTag.
 GLOBAL_ADDFRIEND_ERROR_MALFORMED_CN	You must enter a BattleTag.
+GLOBAL_ADDFRIEND_ERROR_EMAIL_BLOCKED_CN	You can add a friend only by using their BattleTag.
 GLOBAL_MOBILECHAT_RETURN_TO_MENU	Return to menu
 GLOBAL_MOBILECHAT_RETURN_TO_GAME	Close
 GLOBAL_MOBILECHAT_NOTIFICATION_MULLIGAIN	Game started!
@@ -1830,8 +1834,8 @@ GLOBAL_KEYWORD_PREPARING	Preparing
 GLOBAL_KEYWORD_PREPARING_TEXT	Spent {0} Mana to discount by {1}.\nLocked in hand this turn.
 GLOBAL_KEYWORD_PREPARED	Prepared
 GLOBAL_KEYWORD_PREPARED_TEXT	Spent {0} Mana to discount by {1}.
-GLOBAL_KEYWORD_BACON_DEITY	Deity
-GLOBAL_KEYWORD_BACON_DEITY_TEXT	After 4 friendly Aberrations die each combat, awaken a {0}/{1} {2}.
+GLOBAL_KEYWORD_BACON_DEITY	Deity (X)
+GLOBAL_KEYWORD_BACON_DEITY_TEXT	After X friendly Aberrations die each combat, awaken a {0}/{1} {2}.
 GLOBAL_KEYWORD_BACON_ACTIVATE	Activate (X)
 GLOBAL_KEYWORD_BACON_ACTIVATE_TEXT	Once per turn, click to spend X Gold for an effect.
 GLOBAL_KEYWORD_BACON_ACTIVATE_TOOLTIP	Activate (X)
@@ -1839,6 +1843,10 @@ GLOBAL_KEYWORD_BACON_ACTIVATE_TOOLTIP_TEXT	Once per turn, click to spend X Gold 
 GLOBAL_KEYWORD_OLDGOD_TEXT	Instead of attacking, use 2 of 4 abilities. <i>One <b>Old God</b> per deck.</i>
 GLOBAL_KEYWORD_ULDIR_QUARANTINE_TRACKER	Runes Required
 GLOBAL_KEYWORD_ULDIR_QUARANTINE_TRACKER_TEXT	\n\n\n
+GLOBAL_KEYWORD_BACON_MISSION	Mission
+GLOBAL_KEYWORD_BACON_MISSION_TEXT	Complete for a one-time reward.
+GLOBAL_KEYWORD_BACON_ELEMENTALINVOCATION	Elemental Invocation
+GLOBAL_KEYWORD_BACON_ELEMENTALINVOCATION_TEXT	A Tavern spell that gives stats and a temporary Bonus Keyword to Elementals.
 GLOBAL_DOWNLOAD_MANAGER	Downloads	Label for the Download Manager menu
 GLOBAL_DOWNLOAD_MANAGER_GAME_MODES	Game Modes	Label for the Download Manager - Game modes section
 GLOBAL_DOWNLOAD_MANAGER_SETTINGS	Settings	Label for the Download Manager - Settings section

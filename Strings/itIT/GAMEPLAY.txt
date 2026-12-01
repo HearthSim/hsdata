@@ -209,7 +209,7 @@ GAMEPLAY_END_OF_GAME_VICTORY_MAYBE	Vittoria?
 GAMEPLAY_END_TURN	FINE TURNO	
 GAMEPLAY_END_TURN_ALLY_WAITING	L'ALLEATO HA FINITO	
 GAMEPLAY_END_TURN_BUTTON_COUNTDOWN	{0} s	0 = An integer of the number of seconds left in the turn.
-GAMEPLAY_END_TURN_WAITING	IN ATTESA	
+GAMEPLAY_END_TURN_WAITING	ANNULLA	
 GAMEPLAY_ENEMY_TURN	ATTESA	
 GAMEPLAY_ERROR_PLAY_REJECTED	Troppo tardi! Il tuo turno è finito.	
 GAMEPLAY_FATIGUE_HISTORY_TEXT	Provare a pescare da un mazzo esaurito infligge danni crescenti al tuo eroe.	
@@ -280,6 +280,7 @@ GAMEPLAY_MISSING_OPPONENT_NAME	Avversario
 GAMEPLAY_MISSING_TEAMMATE_NAME	Il tuo partner	
 GAMEPLAY_MOBILE_BATTLECRY_CANCELED	Grido di Battaglia annullato.	
 GAMEPLAY_MOBILE_TARGETING_CANCELED	Scelta del bersaglio annullata.	
+GAMEPLAY_MULLIGAN_ALLIED_HAND	Mano dell'Alleato	
 GAMEPLAY_MULLIGAN_ANOMALIES	Anomalie	
 GAMEPLAY_MULLIGAN_ANOMALY	Anomalia	
 GAMEPLAY_MULLIGAN_ANOMALY_SUBTITLE	Effetto casuale in gioco	
@@ -293,8 +294,11 @@ GAMEPLAY_MULLIGAN_CHO_GALL_5	Ogreghizzati
 GAMEPLAY_MULLIGAN_REPLACE	SOSTITUISCI	
 GAMEPLAY_MULLIGAN_STARTING_HAND	Mano iniziale	
 GAMEPLAY_MULLIGAN_SUBTITLE	Scegli se sostituire le carte	
+GAMEPLAY_MULLIGAN_VIEW_ALLY	Visualizza alleato	
+GAMEPLAY_MULLIGAN_VIEW_SELF	Visualizza te stesso	
 GAMEPLAY_MULLIGAN_WAITING	L'avversario sta ancora scegliendo...	
 GAMEPLAY_MULLIGAN_WAITING_CONFIRMATION	In attesa	
+GAMEPLAY_MULLIGAN_WAITING_MULTI	Gli altri giocatori stanno scegliendo...	
 GAMEPLAY_MURLOC_HOLMES_CLUE	Indizio	
 GAMEPLAY_MURLOC_HOLMES_QUESTION_1	Quale carta era presente nella mano iniziale dell'avversario?	
 GAMEPLAY_MURLOC_HOLMES_QUESTION_2	Quale carta è nella mano dell'avversario?	
@@ -348,6 +352,7 @@ GAMEPLAY_PlayErrors_REQ_FRIENDLY_REBORN_MINION_DIED_THIS_GAME	Nessun tuo servito
 GAMEPLAY_PlayErrors_REQ_FRIENDLY_TARGET	Seleziona un tuo personaggio	
 GAMEPLAY_PlayErrors_REQ_FRIENDLY_TAUNT_MINION_DIED_THIS_GAME	Nessun tuo servitore valido è morto in questa partita	
 GAMEPLAY_PlayErrors_REQ_FROZEN_TARGET	Seleziona un servitore Congelato	
+GAMEPLAY_PlayErrors_REQ_HAND_MIN_SIZE	Devi avere almeno {0} |4(carta,carte) nella tua mano	
 GAMEPLAY_PlayErrors_REQ_HAND_NOT_FULL	La tua mano è piena	
 GAMEPLAY_PlayErrors_REQ_HAS_OVERLOADED_MANA	Devi avere Cristalli di Mana Sovraccaricati	
 GAMEPLAY_PlayErrors_REQ_HAS_PLAYED_SPELL_THIS_GAME	Devi aver giocato una Magia in questa partita	
@@ -381,6 +386,7 @@ GAMEPLAY_PlayErrors_REQ_NOT_DISABLED_HERO_POWER	Il tuo Potere Eroe è disabilita
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE	Questo personaggio ha già attaccato	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_GAMEMODEBUTTON_DARK_GIFT	Si può usare solo una volta per turno	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_GAMEMODEBUTTON_DARK_GIFT_DISABLED	Si può usare solo {0} |4(volta,volte) per partita	
+GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_OLD_GOD	Questo Dio Antico non ha più abilità	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_TITAN	Questo Titano non ha più abilità	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_HERO_POWER	I Poteri Eroe possono essere usati una sola volta per turno	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_LOCATION	Questo Luogo non può essere usato\nper un altro turno	
@@ -392,6 +398,7 @@ GAMEPLAY_PlayErrors_REQ_NOT_MINION_DORMANT	Questo servitore è Dormiente
 GAMEPLAY_PlayErrors_REQ_NOT_MINION_JUST_PLAYED	I servitori non possono attaccare nel turno in cui vengono giocati	
 GAMEPLAY_PlayErrors_REQ_NUM_ENEMY_MINION_SLOTS	L'avversario ha troppi servitori per poter giocare quella carta	
 GAMEPLAY_PlayErrors_REQ_NUM_MINION_SLOTS	Controlli troppi servitori per poterlo fare	
+GAMEPLAY_PlayErrors_REQ_ONE_MINION_WITHOUT_TAG	Non hai un servitore valido	
 GAMEPLAY_PlayErrors_REQ_OPPONENT_PLAYED_CARDS_THIS_GAME	Il tuo avversario non ha ancora giocato carte	
 GAMEPLAY_PlayErrors_REQ_PREPARE	Il costo non può essere ridotto ulteriormente	
 GAMEPLAY_PlayErrors_REQ_SECRET_ZONE_CAP	Puoi avere solo {0} carte nella\ntua Zona Segreta	
@@ -400,6 +407,7 @@ GAMEPLAY_PlayErrors_REQ_SOURCE_MUST_HAVE_TAG_CHARGES	Le Cariche sono esaurite.
 GAMEPLAY_PlayErrors_REQ_SPELL_TARGET	Seleziona una Magia	
 GAMEPLAY_PlayErrors_REQ_STEALTHED_TARGET	Seleziona un servitore con Furtività	
 GAMEPLAY_PlayErrors_REQ_SUBCARD_IS_PLAYABLE	Nessuna di queste opzioni è valida	
+GAMEPLAY_PlayErrors_REQ_SUBCARD_IS_PLAYABLE_OLD_GOD	Le abilità di quel Dio Antico non possono essere usate in questo momento	
 GAMEPLAY_PlayErrors_REQ_SUBCARD_IS_PLAYABLE_TITAN	Le abilità di quel Titano non possono essere usate al momento	
 GAMEPLAY_PlayErrors_REQ_TARGET_ATTACKED_THIS_TURN	Il bersaglio deve essere un personaggio che ha già attaccato	
 GAMEPLAY_PlayErrors_REQ_TARGET_EXACT_ATTACK	Seleziona un servitore con Attacco pari a {0}	
@@ -434,6 +442,9 @@ GAMEPLAY_PlayErrors_REQ_TARGET_NOT_VAMPIRE	Questo servitore è già un vampiro
 GAMEPLAY_PlayErrors_REQ_TARGET_SILVER_HAND_RECRUIT	Seleziona una Recluta Mano d'Argento	
 GAMEPLAY_PlayErrors_REQ_TARGET_TAUNTER_CHARACTER	Un personaggio con Provocazione ti ostacola	
 GAMEPLAY_PlayErrors_REQ_TARGET_TAUNTER_MINION	Un servitore con Provocazione ti ostacola	
+GAMEPLAY_PlayErrors_REQ_TARGET_TECH_TIER_EXACT	Il bersaglio deve essere di Livello {0}	
+GAMEPLAY_PlayErrors_REQ_TARGET_TECH_TIER_MAX	Il bersaglio deve essere di Livello {0} o inferiore	
+GAMEPLAY_PlayErrors_REQ_TARGET_TECH_TIER_MIN	Il bersaglio deve essere di Livello {0} o superiore	
 GAMEPLAY_PlayErrors_REQ_TARGET_TO_ATTACK	Non c'è nulla da attaccare	
 GAMEPLAY_PlayErrors_REQ_TARGET_TO_PLAY	Non puoi farlo senza un bersaglio	
 GAMEPLAY_PlayErrors_REQ_TARGET_WITH_BATTLECRY	Seleziona un servitore con Grido di Battaglia	

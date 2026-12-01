@@ -52,6 +52,7 @@ GLOBAL_ACCOUNT_LINKING_CONFIRM_LINKED	เชื่อมโยงบัญชี
 GLOBAL_ACCOUNT_LINKING_CONFIRM_WAITING	กำลังดำเนินการ...	
 GLOBAL_ADDFRIEND_BUTTON	เพิ่มเป็นเพื่อน	
 GLOBAL_ADDFRIEND_ERROR_ALREADY_FRIEND	บุคคลนั้นเป็นเพื่อนของคุณอยู่แล้ว	
+GLOBAL_ADDFRIEND_ERROR_EMAIL_BLOCKED_CN	คุณต้องใช้ BattleTag เพื่อ[b]เพิ่มเพื่อนเท่านั้น	
 GLOBAL_ADDFRIEND_ERROR_MALFORMED	คุณต้องป้อนอีเมลแอดเดรสหรือ Battle Tag	
 GLOBAL_ADDFRIEND_ERROR_MALFORMED_CN	คุณต้องกรอก BattleTag	
 GLOBAL_ADDFRIEND_HEADER	เพิ่มเพื่อน <color=#5ecaf0ff>Battle.net</color>	
@@ -478,6 +479,7 @@ GLOBAL_END_GAME	จบเกม
 GLOBAL_ENTER	เข้าเล่น	
 GLOBAL_ERROR	ข้อผิดพลาด	
 GLOBAL_ERROR_ACCOUNT_LICENSES	เราพบปัญหาในการตรวจสอบสิ่งที่คุณเป็นเจ้าของ อาจมีอะไรบางอย่างหายไป ขออภัยด้วย! เราจะลองอีกครั้งในครั้งถัดไปที่คุณล็อกอิน	
+GLOBAL_ERROR_AGE_SIGNALS_REQUIRED	Hearthstone ต้องการทราบช่วงอายุของคุณเพื่อเข้าสู่ระบบให้คุณ โปรดแชร์หรือยืนยันอายุของคุณผ่านอุปกรณ์นี้ แล้วแตะเพื่อลองอีกครั้ง	
 GLOBAL_ERROR_ASSET_CREATE_PERSISTENT_DATA_PATH	ไม่สามารถสร้างโฟลเดอร์เพื่อบันทึกข้อมูลที่ {0} ได้	0=folder path
 GLOBAL_ERROR_ASSET_DOWNLOAD_FAILED	ไม่สามารถดาวน์โหลดข้อมูลเกม {0}	0=asset name
 GLOBAL_ERROR_ASSET_INCORRECT_DATA	มีข้อมูลเกม {0} ที่ไม่ถูกต้อง	0=asset name
@@ -750,7 +752,7 @@ GLOBAL_KEYWORD_BACON_ACTIVATE_TEXT	เทิร์นละครั้ง ค�
 GLOBAL_KEYWORD_BACON_ACTIVATE_TOOLTIP	เปิดใช้ (X)	
 GLOBAL_KEYWORD_BACON_ACTIVATE_TOOLTIP_TEXT	เทิร์นละครั้ง คลิกเลือกใช้ X_ทอง[b]เพื่อใช้ผลบางอย่าง	
 GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS	คีย์เวิร์ดโบนัส	
-GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS_TEXT	ยั่วยุ โล่ศักดิ์สิทธิ์ คืนชีพ ปล่อยพิษ วายุพิโรธ ซ่อนตัว	
+GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS_TEXT	ยั่วยุ โล่ศักดิ์สิทธิ์ คืนชีพ ปล่อยพิษ วายุพิโรธ ทนทายาด	
 GLOBAL_KEYWORD_BACON_BOUNTY	ค่าหัว	
 GLOBAL_KEYWORD_BACON_BOUNTY_TEXT	เวทมนตร์โรงเตี๊ยม[b]ขั้น_3_ที่จะปรากฏ[b]ในล็อบบี้ที่มีโจรสลัด	
 GLOBAL_KEYWORD_BACON_BUDDY	คู่หู	
@@ -763,18 +765,22 @@ GLOBAL_KEYWORD_BACON_CHROMADRAKE	โครมาเดรค
 GLOBAL_KEYWORD_BACON_CHROMADRAKE_TEXT	หนึ่งในมังกรห้าตัวที่มี[b]คำรามสู้ศึกแตกต่างกัน	
 GLOBAL_KEYWORD_BACON_CONSUME	กิน	
 GLOBAL_KEYWORD_BACON_CONSUME_TEXT	นำมินเนี่ยนออก[b]หนึ่งตัวเพื่อได้รับ[b]ค่าพลังของมัน	
-GLOBAL_KEYWORD_BACON_DEITY	เทพ	
-GLOBAL_KEYWORD_BACON_DEITY_TEXT	หลังจากอสูรวิปริตฝ่ายคุณ[b]ตาย 4_ตัวในการต่อสู้[b]แต่ละรอบ ปลุก {0}/{1} {2}	
+GLOBAL_KEYWORD_BACON_DEITY	เทพ (X)	
+GLOBAL_KEYWORD_BACON_DEITY_TEXT	หลังจากอสูรวิปริตฝ่ายคุณ[b]ตาย X_ตัวในการต่อสู้[b]แต่ละรอบ ปลุก{2} {0}/{1}	
 GLOBAL_KEYWORD_BACON_DISCOUNTED	ลดราคา	
 GLOBAL_KEYWORD_BACON_DISCOUNTED_TEXT	เครื่องประดับชิ้นนี้มีราคาลดลง (1)	
 GLOBAL_KEYWORD_BACON_ELEMENTAL_BONUS	โบนัสวิญญาณธาตุ	
 GLOBAL_KEYWORD_BACON_ELEMENTAL_BONUS_TEXT	มอบเพิ่ม {0}	
+GLOBAL_KEYWORD_BACON_ELEMENTALINVOCATION	คาถาวิญญาณธาตุ	
+GLOBAL_KEYWORD_BACON_ELEMENTALINVOCATION_TEXT	เวทมนตร์โรงเตี๊ยมที่[b]มอบค่าพลังและคีย์เวิร์ด[b]โบนัสชั่วคราวหนึ่งอย่าง[b]ให้วิญญาณธาตุ	
 GLOBAL_KEYWORD_BACON_FODDER	เหยื่อ	
 GLOBAL_KEYWORD_BACON_FODDER_COUNT	เหยื่อในการรีเฟรช	
 GLOBAL_KEYWORD_BACON_FODDER_COUNT_TEXT	รีเฟรชครั้งถัดไปของคุณ[b]จะมีเหยื่อ {0}_ตัว	
 GLOBAL_KEYWORD_BACON_FODDER_TEXT	ขณะเหยื่ออยู่ในโรงเตี๊ยม มันสุ่มกลายเป็นอาหาร[b]ของปีศาจฝ่ายคุณหนึ่งตัว	
 GLOBAL_KEYWORD_BACON_FREEZE	แช่แข็ง	
 GLOBAL_KEYWORD_BACON_FREEZE_TEXT	มินเนี่ยนที่ถูกแช่แข็ง[b]จะอยู่ในร้านค้าใน[b]เทิร์นถัดไป	
+GLOBAL_KEYWORD_BACON_MISSION	ภารกิจ	
+GLOBAL_KEYWORD_BACON_MISSION_TEXT	ทำให้สำเร็จเพื่อรับ[b]รางวัลที่ได้ครั้งเดียว	
 GLOBAL_KEYWORD_BACON_PASS	ส่ง	
 GLOBAL_KEYWORD_BACON_PASS_TEXT	ส่งไปยังมือของ[b]เพื่อนร่วมทีม	
 GLOBAL_KEYWORD_BACON_PIRATE_BONUS	โบนัสโจรสลัด	
@@ -787,6 +793,8 @@ GLOBAL_KEYWORD_BACON_RALLY	ปลุกใจ
 GLOBAL_KEYWORD_BACON_RALLY_TEXT	ความสามารถทำงาน[b]ทุกครั้งที่มันโจมตี	
 GLOBAL_KEYWORD_BACON_REBORN	คืนชีพ	
 GLOBAL_KEYWORD_BACON_REBORN_TEXT	เรียกร่างก๊อปปี้ใหม่[b]ที่มีพลังชีวิต 1 แต้ม[b]ในครั้งแรกที่มันตาย	
+GLOBAL_KEYWORD_BACON_RESILIENT	ทนทายาด	
+GLOBAL_KEYWORD_BACON_RESILIENT_TEXT	ได้รับความเสียหาย[b]ครึ่งเดียวเมื่อถูกโจมตี	
 GLOBAL_KEYWORD_BACON_STEALTH	ซ่อนตัว	
 GLOBAL_KEYWORD_BACON_STEALTH_TEXT	ไม่ถูกโจมตี[b]จนกว่ามันจะโจมตี	
 GLOBAL_KEYWORD_BACON_TAVERN_SPELL_BONUS	โบนัสเวทมนตร์โรงเตี๊ยม	
