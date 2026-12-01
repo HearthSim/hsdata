@@ -209,7 +209,7 @@ GAMEPLAY_END_OF_GAME_VICTORY_MAYBE	¿Habrás ganado?
 GAMEPLAY_END_TURN	LISTO	
 GAMEPLAY_END_TURN_ALLY_WAITING	ALIADO LISTO	
 GAMEPLAY_END_TURN_BUTTON_COUNTDOWN	{0}s	0 = An integer of the number of seconds left in the turn.
-GAMEPLAY_END_TURN_WAITING	ESPERANDO	
+GAMEPLAY_END_TURN_WAITING	CANCELAR	
 GAMEPLAY_ENEMY_TURN	ESPERANDO	
 GAMEPLAY_ERROR_PLAY_REJECTED	¡Demasiado tarde! Tu turno ya terminó.	
 GAMEPLAY_FATIGUE_HISTORY_TEXT	Si intentas robar una carta de un mazo vacío, le provocarás más daño a tu héroe.	
@@ -280,6 +280,7 @@ GAMEPLAY_MISSING_OPPONENT_NAME	Tu adversario
 GAMEPLAY_MISSING_TEAMMATE_NAME	Tu compañero	
 GAMEPLAY_MOBILE_BATTLECRY_CANCELED	Grito de batalla cancelado.	
 GAMEPLAY_MOBILE_TARGETING_CANCELED	Selección de objetivo cancelada.	
+GAMEPLAY_MULLIGAN_ALLIED_HAND	Mano del aliado	
 GAMEPLAY_MULLIGAN_ANOMALIES	Anomalías	
 GAMEPLAY_MULLIGAN_ANOMALY	Anomalía	
 GAMEPLAY_MULLIGAN_ANOMALY_SUBTITLE	Efecto aleatorio en juego	
@@ -293,8 +294,11 @@ GAMEPLAY_MULLIGAN_CHO_GALL_5	Ogrizar
 GAMEPLAY_MULLIGAN_REPLACE	REEMPLAZADA	
 GAMEPLAY_MULLIGAN_STARTING_HAND	Mano inicial	
 GAMEPLAY_MULLIGAN_SUBTITLE	Conserva o reemplaza tus cartas	
+GAMEPLAY_MULLIGAN_VIEW_ALLY	Ver mano de aliado	
+GAMEPLAY_MULLIGAN_VIEW_SELF	Ver mano propia	
 GAMEPLAY_MULLIGAN_WAITING	Tu adversario está eligiendo...	
 GAMEPLAY_MULLIGAN_WAITING_CONFIRMATION	Esperando	
+GAMEPLAY_MULLIGAN_WAITING_MULTI	Los demás jugadores están eligiendo...	
 GAMEPLAY_MURLOC_HOLMES_CLUE	Pista	
 GAMEPLAY_MURLOC_HOLMES_QUESTION_1	¿Qué carta estaba en la mano inicial de tu adversario?	
 GAMEPLAY_MURLOC_HOLMES_QUESTION_2	¿Qué carta está en la mano de tu adversario?	
@@ -348,6 +352,7 @@ GAMEPLAY_PlayErrors_REQ_FRIENDLY_REBORN_MINION_DIED_THIS_GAME	Ningún esbirro al
 GAMEPLAY_PlayErrors_REQ_FRIENDLY_TARGET	Selecciona un personaje aliado	
 GAMEPLAY_PlayErrors_REQ_FRIENDLY_TAUNT_MINION_DIED_THIS_GAME	Ningún esbirro aliado válido ha muerto en esta partida	
 GAMEPLAY_PlayErrors_REQ_FROZEN_TARGET	Selecciona un personaje Congelado	
+GAMEPLAY_PlayErrors_REQ_HAND_MIN_SIZE	Necesitas al menos {0} |4(carta,cartas) en la mano	
 GAMEPLAY_PlayErrors_REQ_HAND_NOT_FULL	Tu mano está llena	
 GAMEPLAY_PlayErrors_REQ_HAS_OVERLOADED_MANA	Debes tener maná sobrecargado	
 GAMEPLAY_PlayErrors_REQ_HAS_PLAYED_SPELL_THIS_GAME	Tienes que haber jugado un hechizo en esta partida	
@@ -381,6 +386,7 @@ GAMEPLAY_PlayErrors_REQ_NOT_DISABLED_HERO_POWER	Tu Poder de héroe está deshabi
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE	Ese personaje ya atacó	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_GAMEMODEBUTTON_DARK_GIFT	Solo se puede usar una vez por turno	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_GAMEMODEBUTTON_DARK_GIFT_DISABLED	Solo se puede usar {0} |4(vez,veces) por partida	
+GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_OLD_GOD	Este dios antiguo no tiene más habilidades	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_ACTIVATE_TITAN	Este titán no tiene más habilidades	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_HERO_POWER	Los Poderes de héroe solo pueden usarse una vez por turno	
 GAMEPLAY_PlayErrors_REQ_NOT_EXHAUSTED_LOCATION	Ese Lugar no puede usarse\nhasta dentro de un turno	
@@ -392,6 +398,7 @@ GAMEPLAY_PlayErrors_REQ_NOT_MINION_DORMANT	Ese esbirro está dormido
 GAMEPLAY_PlayErrors_REQ_NOT_MINION_JUST_PLAYED	Los esbirros no pueden atacar \ndurante el turno en que se juegan	
 GAMEPLAY_PlayErrors_REQ_NUM_ENEMY_MINION_SLOTS	Tu adversario tiene demasiados esbirros para jugar esa carta	
 GAMEPLAY_PlayErrors_REQ_NUM_MINION_SLOTS	Tienes demasiados esbirros para jugar esa carta	
+GAMEPLAY_PlayErrors_REQ_ONE_MINION_WITHOUT_TAG	No tienes un esbirro válido	
 GAMEPLAY_PlayErrors_REQ_OPPONENT_PLAYED_CARDS_THIS_GAME	Tu oponente no ha jugado ninguna carta	
 GAMEPLAY_PlayErrors_REQ_PREPARE	El costo no se puede reducir más	
 GAMEPLAY_PlayErrors_REQ_SECRET_ZONE_CAP	Solo puedes tener {0} cartas en\ntu zona de secretos	
@@ -400,6 +407,7 @@ GAMEPLAY_PlayErrors_REQ_SOURCE_MUST_HAVE_TAG_CHARGES	No le quedan cargas.
 GAMEPLAY_PlayErrors_REQ_SPELL_TARGET	Elige un hechizo	
 GAMEPLAY_PlayErrors_REQ_STEALTHED_TARGET	Selecciona un personaje en Sigilo	
 GAMEPLAY_PlayErrors_REQ_SUBCARD_IS_PLAYABLE	Ninguna de estas opciones es válida	
+GAMEPLAY_PlayErrors_REQ_SUBCARD_IS_PLAYABLE_OLD_GOD	No se pueden usar las habilidades de ese dios antiguo en este momento	
 GAMEPLAY_PlayErrors_REQ_SUBCARD_IS_PLAYABLE_TITAN	No se pueden usar las habilidades del titán en este momento	
 GAMEPLAY_PlayErrors_REQ_TARGET_ATTACKED_THIS_TURN	Debes hacer objetivo en un personaje que ya haya atacado	
 GAMEPLAY_PlayErrors_REQ_TARGET_EXACT_ATTACK	Selecciona un esbirro con {0} de Ataque	
@@ -434,6 +442,9 @@ GAMEPLAY_PlayErrors_REQ_TARGET_NOT_VAMPIRE	Ese esbirro ya es un vampiro
 GAMEPLAY_PlayErrors_REQ_TARGET_SILVER_HAND_RECRUIT	Selecciona un Recluta de la Mano de Plata	
 GAMEPLAY_PlayErrors_REQ_TARGET_TAUNTER_CHARACTER	Hay un personaje con Provocación en el camino	
 GAMEPLAY_PlayErrors_REQ_TARGET_TAUNTER_MINION	Hay un esbirro con Provocación en el camino	
+GAMEPLAY_PlayErrors_REQ_TARGET_TECH_TIER_EXACT	El objetivo debe ser nivel {0}	
+GAMEPLAY_PlayErrors_REQ_TARGET_TECH_TIER_MAX	El objetivo debe ser nivel {0} o inferior	
+GAMEPLAY_PlayErrors_REQ_TARGET_TECH_TIER_MIN	El objetivo debe ser nivel {0} o superior	
 GAMEPLAY_PlayErrors_REQ_TARGET_TO_ATTACK	No hay nada que atacar	
 GAMEPLAY_PlayErrors_REQ_TARGET_TO_PLAY	No puedes hacer esa jugada sin un objetivo	
 GAMEPLAY_PlayErrors_REQ_TARGET_WITH_BATTLECRY	Selecciona un personaje con Grito de batalla	

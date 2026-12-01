@@ -10,6 +10,6 @@ https://hearthstonejson.com
 
 ---
 
-Version: 37.0.2.256589
+Version: 37.2.0.258741
 
 https://hearthsim.info

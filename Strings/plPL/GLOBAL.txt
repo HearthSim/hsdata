@@ -52,6 +52,7 @@ GLOBAL_ACCOUNT_LINKING_CONFIRM_LINKED	Konto połączone!
 GLOBAL_ACCOUNT_LINKING_CONFIRM_WAITING	Pracujemy nad tym…	
 GLOBAL_ADDFRIEND_BUTTON	Dodaj jako znajomego	
 GLOBAL_ADDFRIEND_ERROR_ALREADY_FRIEND	Ta osoba należy już do twoich znajomych.	
+GLOBAL_ADDFRIEND_ERROR_EMAIL_BLOCKED_CN	Możesz dodać znajomego jedynie na pomocą jego BattleTagu.	
 GLOBAL_ADDFRIEND_ERROR_MALFORMED	Musisz podać adres e-mail lub BattleTag.	
 GLOBAL_ADDFRIEND_ERROR_MALFORMED_CN	Musisz wprowadzić BattleTag.	
 GLOBAL_ADDFRIEND_HEADER	Dodaj znajomego na koncie <color=#5ecaf0ff>Battle.net</color>	
@@ -478,6 +479,7 @@ GLOBAL_END_GAME	Zakończ grę
 GLOBAL_ENTER	Wejdź	
 GLOBAL_ERROR	Błąd	
 GLOBAL_ERROR_ACCOUNT_LICENSES	Mieliśmy trochę kłopotów z ustaleniem, co znajduje się w twoim posiadaniu, więc paru rzeczy może brakować. Przepraszamy! Postaramy się to naprawić przy następnym logowaniu.	
+GLOBAL_ERROR_AGE_SIGNALS_REQUIRED	Aby zalogować się do Hearthstone, musisz podać przedział wiekowy. Udostępnij lub potwierdź swój wiek na tym urządzeniu i dotknij ekranu, aby spróbować ponownie.	
 GLOBAL_ERROR_ASSET_CREATE_PERSISTENT_DATA_PATH	Nie udało się stworzyć folderu do zapisu danych w {0}.	0=folder path
 GLOBAL_ERROR_ASSET_DOWNLOAD_FAILED	Nie udało się pobrać składnika {0}.	0=asset name
 GLOBAL_ERROR_ASSET_INCORRECT_DATA	Składnik {0} zawiera nieprawidłowe dane.	0=asset name
@@ -750,7 +752,7 @@ GLOBAL_KEYWORD_BACON_ACTIVATE_TEXT	Raz na turę kliknij, by wydać X szt. złota
 GLOBAL_KEYWORD_BACON_ACTIVATE_TOOLTIP	Aktywacja (X)	
 GLOBAL_KEYWORD_BACON_ACTIVATE_TOOLTIP_TEXT	Raz na turę kliknij, by wydać X szt. złota i wyzwolić efekt.	
 GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS	Dodatkowe słowa kluczowe	
-GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS_TEXT	Prowokacja, Boska_tarcza, Odrodzenie, Jad, Furia_wichru, Ukrycie	
+GLOBAL_KEYWORD_BACON_BONUS_KEYWORDS_TEXT	Prowokacja, Boska tarcza, Odrodzenie, Jad, Furia wichru, Wytrzymałość.	
 GLOBAL_KEYWORD_BACON_BOUNTY	Zlecenie	
 GLOBAL_KEYWORD_BACON_BOUNTY_TEXT	Zaklęcie z Karczmy z Poziomu 3 jest dostępne, gdy w poczekalni są Piraci.	
 GLOBAL_KEYWORD_BACON_BUDDY	Towarzysz	
@@ -763,18 +765,22 @@ GLOBAL_KEYWORD_BACON_CHROMADRAKE	Chromasmokowiec
 GLOBAL_KEYWORD_BACON_CHROMADRAKE_TEXT	Jeden z pięciu Smoków z różnymi Okrzykami bojowymi.	
 GLOBAL_KEYWORD_BACON_CONSUME	Pożryj	
 GLOBAL_KEYWORD_BACON_CONSUME_TEXT	Usuń stronnika, aby przejąć jego statystyki.	
-GLOBAL_KEYWORD_BACON_DEITY	Bóstwo	
-GLOBAL_KEYWORD_BACON_DEITY_TEXT	W każdej walce, gdy zginą 4 przyjazne Aberracje, przebudź: {2} {0}/{1}.	
+GLOBAL_KEYWORD_BACON_DEITY	Bóstwo (X)	
+GLOBAL_KEYWORD_BACON_DEITY_TEXT	W_każdej walce, gdy_zginą X przyjazne Aberracje, przebudź: {2} {0}/{1}.	
 GLOBAL_KEYWORD_BACON_DISCOUNTED	Zniżka	
 GLOBAL_KEYWORD_BACON_DISCOUNTED_TEXT	Ta Ozdoba kosztuje (1)_mniej niż zwykle.	
 GLOBAL_KEYWORD_BACON_ELEMENTAL_BONUS	Premia: żywiołak	
 GLOBAL_KEYWORD_BACON_ELEMENTAL_BONUS_TEXT	Daje dodatkowo {0}	
+GLOBAL_KEYWORD_BACON_ELEMENTALINVOCATION	Inwokacja żywiołu	
+GLOBAL_KEYWORD_BACON_ELEMENTALINVOCATION_TEXT	Zaklęcie z_Karczmy, które zapewnia żywiołakom statystyki i_tymczasowe dodatkowe słowo kluczowe.	
 GLOBAL_KEYWORD_BACON_FODDER	Pożywka	
 GLOBAL_KEYWORD_BACON_FODDER_COUNT	Pożywki przy Odświeżeniu	
 GLOBAL_KEYWORD_BACON_FODDER_COUNT_TEXT	Twoje następne Odświeżenie będzie mieć {0}_|4(Pożywkę,Pożywki,Pożywek).	
 GLOBAL_KEYWORD_BACON_FODDER_TEXT	Kiedy ta karta jest w Karczmie, oddaje się na pożarcie losowemu przyjaznemu Demonowi.	
 GLOBAL_KEYWORD_BACON_FREEZE	Zamrożenie	
 GLOBAL_KEYWORD_BACON_FREEZE_TEXT	Zamrożeni stronnicy zostają w sklepie w następnej turze.	
+GLOBAL_KEYWORD_BACON_MISSION	Misja	
+GLOBAL_KEYWORD_BACON_MISSION_TEXT	Ukończ, aby_otrzymać jednorazową nagrodę.	
 GLOBAL_KEYWORD_BACON_PASS	Przekaż	
 GLOBAL_KEYWORD_BACON_PASS_TEXT	Wyślij do ręki twojego towarzysza.	
 GLOBAL_KEYWORD_BACON_PIRATE_BONUS	Premia za Pirata	
@@ -787,6 +793,8 @@ GLOBAL_KEYWORD_BACON_RALLY	Natchnienie
 GLOBAL_KEYWORD_BACON_RALLY_TEXT	Robi coś za każdym razem, gdy atakuje.	
 GLOBAL_KEYWORD_BACON_REBORN	Odrodzenie	
 GLOBAL_KEYWORD_BACON_REBORN_TEXT	Gdy zginie po raz pierwszy, przyzywa nową kopię z 1 pkt. zdrowia.	
+GLOBAL_KEYWORD_BACON_RESILIENT	Wytrzymałość	
+GLOBAL_KEYWORD_BACON_RESILIENT_TEXT	Otrzymuje połowę obrażeń od_ataku.	
 GLOBAL_KEYWORD_BACON_STEALTH	Ukrycie	
 GLOBAL_KEYWORD_BACON_STEALTH_TEXT	Ten stronnik nie może być atakowany, dopóki sam nie zaatakuje.	
 GLOBAL_KEYWORD_BACON_TAVERN_SPELL_BONUS	Premia: zaklęcie z Karczmy	

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<CardDefs build="256589">
+<CardDefs build="258741">
 <Entity CardID="AIBot_DemonHunterTrainee_001_hb" ID="91661" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Dämonenjägerlehrling</deDE>
@@ -50664,10 +50664,7 @@ Por eso fue Rajh quien debió asumir la responsabilidad más_importante.</esES>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>Zieht in @_Zügen 2_Karten und verringert ihre Kosten um (2).</deDE>
 		<enUS>In @ turns, draw 2 cards. Reduce their Costs by (2).</enUS>
-		<esES>En @ turnos,
-roba 2 cartas.
-Reduce sus costes
-en (2) cristales.</esES>
+		<esES>En @ turnos, roba 2 cartas. Reduce sus costes en (2) cristales.</esES>
 		<esMX>En @ turnos, roba 2 cartas. Reduce su costo en (2).</esMX>
 		<frFR>Dans @_|4(tour,tours), vous piochez 2_cartes. Réduit leur_coût de (2)_|4(cristal,cristaux).</frFR>
 		<itIT>Tra @ turni, pesca 2 carte e ne riduce il costo di (2).</itIT>
@@ -50712,6 +50709,7 @@ en (2) cristales.</esES>
 	<Tag enumID="1635" name="SPELL_SCHOOL" type="Int" value="6"/>
 	<Tag enumID="1724" name="1" type="Int" value="1"/>
 	<Tag enumID="2311" name="OBJECTIVE" type="Int" value="1"/>
+	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 	<Tag enumID="2889" name="TAG_SCRIPT_DATA_NUM_3" type="Int" value="1"/>
 	<Tag enumID="4623" name="1" type="Int" value="1"/>
 	<Tag enumID="4960" name="OBJECTIVE_COUNTDOWN" type="Int" value="1"/>
@@ -50735,19 +50733,18 @@ en (2) cristales.</esES>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>Nachdem Ihr eine neutrale Karte ausgespielt habt:&amp; Euer nächster Zauber in diesem Zug kostet (1) weniger.</deDE>
-		<enUS>After you play a neutral card,&amp; your next spell costs (1) less this turn.</enUS>
+		<enUS>After you play a Neutral card,&amp; your next spell costs (1) less this turn.</enUS>
 		<esES>Después de que juegues una carta neutral,&amp; tu siguiente hechizo cuesta (1) cristal menos este turno.</esES>
 		<esMX>Después de jugar una carta neutral,&amp; tu próximo hechizo cuesta (1) menos en este turno.</esMX>
 		<frFR>Une fois que vous avez joué une carte neutre,&amp; votre prochain sort coûte (1)_|4(cristal,cristaux) de moins pendant ce tour.</frFR>
-		<itIT>Dopo che hai giocato una carta Generica,&amp; la tua prossima
- Magia costa (1) in meno in questo turno.</itIT>
+		<itIT>Dopo che hai giocato una carta Generica,&amp; la tua prossima Magia costa (1) in meno per questo turno.</itIT>
 		<jaJP>[x]自分が中立カードを
 手札から使用した後、
 &amp;このターン、自分が次に使う
-__呪文のコストは（1）減る。</jaJP>
+____呪文のコストは（1）減る。</jaJP>
 		<koKR>내가 중립 카드를 낸 후&amp; 이번 턴에 내가 시전하는 다음 주문의 비용이 (1) 감소합니다.</koKR>
-		<plPL>Gdy zagrasz neutralną_kartę,&amp; twoje_następne zaklęcie kosztuje (1) mniej w_tej_turze.</plPL>
-		<ptBR>Depois que você jogar um card Neutro,&amp; seu próximo feitiço custa (1) a menos neste turno.</ptBR>
+		<plPL>Gdy zagrasz neutralną_kartę,&amp; twoje_następne zaklęcie kosztuje (1)_mniej w_tej_turze.</plPL>
+		<ptBR>Depois que você jogar um card Neutro, seu próximo feitiço custa (1) a menos neste turno.</ptBR>
 		<ruRU>После того как вы разыгрываете общую карту,&amp; стоимость следующего заклинания уменьшается на (1)
 до конца хода.</ruRU>
 		<thTH>หลังจากคุณเล่นการ์ดเป็นกลาง&amp; เวทมนตร์ใบถัดไปของคุณ[b]มีค่าร่ายลดลง_(1)_ในเทิร์นนี้</thTH>
@@ -50878,7 +50875,7 @@ Yogg-Saron rozegra za_ciebie dodatkową_turę. &lt;i&gt;(Raz_na_grę).&lt;/i&gt;
 		<koKR>&quot;이장땜&quot; + &quot;론미미&quot;</koKR>
 		<plPL>„Einawokretsjam” + „Norimim”</plPL>
 		<ptBR>&quot;Reknit&quot; + &quot;Norimim&quot;</ptBR>
-		<ruRU>«Акинахем яандалкирп» + «Норимим»</ruRU>
+		<ruRU>«Ьтсоньлетатербози» + «Норимим»</ruRU>
 		<thTH>&quot;ฐ์ษดิะรป&quot; + &quot;นอรยมีเมิ&quot;</thTH>
 		<zhCN>“补修”+“隆尔米米”</zhCN>
 		<zhTW>&quot;匠工手巧&quot; + &quot;倫米彌&quot;</zhTW>
@@ -51303,7 +51300,8 @@ Jeśli udało ci_się aktywować w_tej_grze wszystkie_4 zdolności C'Thuna, zdol
 в четыре раза.</ruRU>
 		<thTH>&lt;b&gt;เทพโบราณ&lt;/b&gt; ถ้าคุณใช้ความสามารถของคาธูน[b]ครบ_4_อย่างในเกมนี้_เอฟเฟกต์ของ[b]มินเนี่ยนตัวนี้เพิ่มขึ้นสี่เท่า</thTH>
 		<zhCN>&lt;b&gt;古神&lt;/b&gt;
-如果你在本局对战中触发了克苏恩的全部4个技能，本随从的技能效果变为四倍。</zhCN>
+如果你在本局对战中触发了克苏恩的全部4个技能，本随从的技能效果
+变为四倍。</zhCN>
 		<zhTW>&lt;b&gt;古神&lt;/b&gt;。在本賽局中如果觸發克蘇恩的全部4個
 技能，此手下的
 技能效果為四倍</zhTW>
@@ -51341,6 +51339,7 @@ Jeśli udało ci_się aktywować w_tej_grze wszystkie_4 zdolności C'Thuna, zdol
 	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 	<Tag enumID="4754" name="OLD_GOD" type="Int" value="1"/>
 	<Tag enumID="4786" name="ACTIVATABLE_MINION" type="Int" value="1"/>
+	<Tag enumID="4911" name="OLD_GOD_CTHUN_TOOLTIP" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BE_013t1" ID="132345" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -51548,11 +51547,9 @@ dois outros lacaios aliados_aleatórios.</ptBR>
 		<zhTW>克蘇恩怒視</zhTW>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
-		<deDE>&lt;b&gt;Lebensentzug&lt;/b&gt;.
-Fügt einem feindlichen Diener 5 Schaden zu.@&lt;b&gt;Lebensentzug&lt;/b&gt;.
-Fügt einem feindlichen Diener 20 Schaden zu.</deDE>
+		<deDE>&lt;b&gt;Lebensentzug&lt;/b&gt;. Fügt einem_feindlichen_Diener 5_Schaden_zu.@&lt;b&gt;Lebensentzug&lt;/b&gt;. Fügt einem_feindlichen_Diener 20_Schaden_zu.</deDE>
 		<enUS>&lt;b&gt;Lifesteal&lt;/b&gt;
-Deal 5 damage to an enemy minion.@&lt;b&gt;Lifesteal&lt;/b&gt;
+Deal 5 damage to an enemy minion.@&lt;b&gt;Lifesteal&lt;/b&gt;.
 Deal 20 damage to an enemy minion.</enUS>
 		<esES>&lt;b&gt;Robo de vida&lt;/b&gt;
 Inflige 5 p. de daño a un esbirro enemigo.@&lt;b&gt;Robo de vida&lt;/b&gt;
@@ -51716,11 +51713,9 @@ Cause 20 de dano a um lacaio inimigo.</ptBR>
 		<zhTW>克蘇恩怒視</zhTW>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
-		<deDE>&lt;b&gt;Lebensentzug&lt;/b&gt;.
-Fügt einem feindlichen Diener 5 Schaden zu.@&lt;b&gt;Lebensentzug&lt;/b&gt;.
-Fügt einem feindlichen Diener 20 Schaden zu.</deDE>
+		<deDE>&lt;b&gt;Lebensentzug&lt;/b&gt;. Fügt einem_feindlichen_Diener 5_Schaden_zu.@&lt;b&gt;Lebensentzug&lt;/b&gt;. Fügt einem_feindlichen_Diener 20_Schaden_zu.</deDE>
 		<enUS>&lt;b&gt;Lifesteal&lt;/b&gt;
-Deal 5 damage to an enemy minion.@&lt;b&gt;Lifesteal&lt;/b&gt;
+Deal 5 damage to an enemy minion.@&lt;b&gt;Lifesteal&lt;/b&gt;.
 Deal 20 damage to an enemy minion.</enUS>
 		<esES>&lt;b&gt;Robo de vida&lt;/b&gt;
 Inflige 5 p. de daño a un esbirro enemigo.@&lt;b&gt;Robo de vida&lt;/b&gt;
@@ -51866,9 +51861,10 @@ abilities to trigger.</enUS>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>&lt;b&gt;Alter Gott.&lt;/b&gt;
-Kostet (1) weniger für jeden Diener mit &lt;b&gt;Todesröcheln&lt;/b&gt;, den Ihr in diesem Spiel herbeigerufen habt.</deDE>
+Kostet (1) weniger für jeden Diener_mit &lt;b&gt;Todesröcheln&lt;/b&gt;,
+den Ihr in diesem Spiel herbeigerufen habt.</deDE>
 		<enUS>[x]&lt;b&gt;Old God&lt;/b&gt;
-Cost (1) less for each
+Costs (1) less for each
 &lt;b&gt;Deathrattle&lt;/b&gt; minion you've
 ___summoned this game.</enUS>
 		<esES>&lt;b&gt;Dios Antiguo.&lt;/b&gt; Cuesta (1) cristal menos por cada esbirro con &lt;b&gt;Último aliento&lt;/b&gt; que hayas invocado esta partida.</esES>
@@ -51876,8 +51872,11 @@ ___summoned this game.</enUS>
 Cuesta (1) menos por cada esbirro con &lt;b&gt;Estertor&lt;/b&gt; que hayas invocado en esta partida.</esMX>
 		<frFR>&lt;b&gt;Dieu très ancien&lt;/b&gt;
 Coûte (1)_|4(cristal,cristaux) de moins pour chaque serviteur avec &lt;b&gt;Râle d’agonie&lt;/b&gt; que vous avez invoqué pendant cette partie.</frFR>
-		<itIT>&lt;b&gt;Dio Antico&lt;/b&gt;. Costa (1) in meno
- per ogni servitore con &lt;b&gt;Rantolo di Morte&lt;/b&gt; che hai evocato sotto il tuo controllo in questa partita.</itIT>
+		<itIT>[x]&lt;b&gt;Dio Antico&lt;/b&gt;.
+Costa (1) in meno per ogni servitore
+con &lt;b&gt;Rantolo di Morte&lt;/b&gt; che hai
+evocato sotto il tuo
+controllo in questa partita.</itIT>
 		<jaJP>[x]&lt;b&gt;旧神&lt;/b&gt;
 この対戦で自分が召喚した
 &lt;b&gt;断末魔&lt;/b&gt;ミニオン1体につき
@@ -51885,9 +51884,12 @@ Coûte (1)_|4(cristal,cristaux) de moins pour chaque serviteur avec &lt;b&gt;Râ
 		<koKR>&lt;b&gt;고대 신&lt;/b&gt;, 이번 게임에서 내가 소환한 &lt;b&gt;죽음의 메아리&lt;/b&gt; 하수인 하나당 비용이 (1)씩 감소합니다.</koKR>
 		<plPL>&lt;b&gt;Przedwieczny Bóg&lt;/b&gt;
 Kosztuje (1)_mniej za_każdego_stronnika z_&lt;b&gt;Agonią&lt;/b&gt; przyzwanego_przez_ciebie w_tej_grze.</plPL>
-		<ptBR>&lt;b&gt;Deus Antigo&lt;/b&gt; Custa (1) a menos para cada lacaio com &lt;b&gt;Último_Suspiro&lt;/b&gt; que você evocou nesta partida.</ptBR>
-		<ruRU>&lt;b&gt;Древний бог&lt;/b&gt;. Стоит на (1) меньше за каждое существо
-с &lt;b&gt;«Предсмертным хрипом»&lt;/b&gt;, призванное вами
+		<ptBR>&lt;b&gt;Deus Antigo&lt;/b&gt;
+Custa (1) a menos para cada lacaio com &lt;b&gt;Último_Suspiro&lt;/b&gt; que você evocou nesta partida.</ptBR>
+		<ruRU>[x]&lt;b&gt;Древний бог&lt;/b&gt;
+Стоит на (1) меньше за каждое
+существо с &lt;b&gt;«Предсмертным
+хрипом»&lt;/b&gt;, призванное вами
 в этом матче.</ruRU>
 		<thTH>&lt;b&gt;เทพโบราณ&lt;/b&gt; ค่าร่ายลดลง_(1)_ต่อมินเนี่ยน &lt;b&gt;เสียงสุดท้าย&lt;/b&gt;_แต่ละตัวที่คุณ[b]เคยเรียกในเกมนี้</thTH>
 		<zhCN>&lt;b&gt;古神&lt;/b&gt;
@@ -52221,7 +52223,7 @@ El efecto continúa hacia la izquierda y derecha con (1) menos de reducción.</e
 	</Tag>
 	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
 		<deDE>M.U.T.T.E.R. IST HIER!</deDE>
-		<enUS>M.O.T.H.E.R HAS ARRIVED!</enUS>
+		<enUS>M.O.T.H.E.R. HAS ARRIVED!</enUS>
 		<esES>¡HA LLEGADO LA MADRE!</esES>
 		<esMX>¡LLEGÓ M.A.D.R.E.!</esMX>
 		<frFR>D.A.M.E. EST LÀ !</frFR>
@@ -52632,7 +52634,7 @@ ______из карт стоимостью от (5).___</ruRU>
 		<deDE>&lt;b&gt;Kampfschrei:&lt;/b&gt; &lt;b&gt;Entdeckt&lt;/b&gt; einen Zauber. Verwandelt ihn in eine Waffe (3/3) mit denselben Kosten, die ihn bei jedem Angriff wirkt.</deDE>
 		<enUS>[x]&lt;b&gt;Battlecry:&lt;/b&gt; &lt;b&gt;Discover&lt;/b&gt; a spell.
 Transform it into a 3/3
-weapon of the same cost that
+weapon of the same Cost that
 casts it each attack.</enUS>
 		<esES>&lt;b&gt;Grito de batalla:&lt;/b&gt;
 &lt;b&gt;Descubre&lt;/b&gt; un hechizo. Se transforma_en un arma 3/3 del_mismo_coste_que_lanza el hechizo en cada ataque.</esES>
@@ -52644,15 +52646,16 @@ casts it each attack.</enUS>
 それを同じコストの3/3の武器に
 変身させる。その武器は
 ____攻撃する度その呪文を使う。</jaJP>
-		<koKR>&lt;b&gt;전투의 함성:&lt;/b&gt; 주문을 &lt;b&gt;발견&lt;/b&gt;합니다. 그 주문을 비용이 같은 3/3 무기로 변신시킵니다. 해당 무기로 공격할 때마다 발견한 주문을 시전합니다.</koKR>
+		<koKR>&lt;b&gt;전투의 함성&lt;/b&gt;: 주문을 &lt;b&gt;발견&lt;/b&gt;합니다. 그 주문을 비용이 같은 3/3 무기로 변신시킵니다. 해당 무기로 공격할 때마다 발견한 주문을 시전합니다.</koKR>
 		<plPL>&lt;b&gt;Okrzyk bojowy:&lt;/b&gt; &lt;b&gt;Odkryj&lt;/b&gt; zaklęcie. Przemień_je w_broń_3/3 o_tym_samym koszcie, rzucającą_to_zaklęcie przy_każdym_ataku.</plPL>
-		<ptBR>&lt;b&gt;Grito de Guerra:&lt;/b&gt; &lt;b&gt;Descubra&lt;/b&gt; um feitiço. Transforme-o em uma arma 3/3 do mesmo custo que o lança a cada ataque.</ptBR>
+		<ptBR>&lt;b&gt;Grito de Guerra:&lt;/b&gt; &lt;b&gt;Descubra&lt;/b&gt; um feitiço. Transforme-o em uma arma 3/3 de mesmo Custo que o lança a cada ataque.</ptBR>
 		<ruRU>&lt;b&gt;Боевой клич:&lt;/b&gt; вы &lt;b&gt;раскапываете&lt;/b&gt; заклинание. Превращает его в оружие 3/3 за ту же стоимость, которое применяет его
 с каждой атакой.</ruRU>
-		<thTH>&lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_&lt;b&gt;ค้นพบ&lt;/b&gt;_เวทมนตร์[b]หนึ่งใบ_เปลี่ยนมันเป็นอาวุธ_3/3 ค่าร่ายเท่ากับที่ร่ายเวทมนตร์นั้น[b]ทุกครั้งที่โจมตี</thTH>
+		<thTH>&lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_&lt;b&gt;ค้นพบ&lt;/b&gt;_เวทมนตร์[b]หนึ่งใบ_เปลี่ยนมันเป็นอาวุธ_3/3 ค่าร่ายเท่ากันที่ร่ายเวทมนตร์นั้น[b]ทุกครั้งที่โจมตี</thTH>
 		<zhCN>&lt;b&gt;战吼：&lt;/b&gt;&lt;b&gt;发现&lt;/b&gt;一个法术，并将其变形成为一张法力值消耗相同的3/3的武器牌。每次用该武器攻击后，都会施放该法术。</zhCN>
 		<zhTW>&lt;b&gt;戰吼：&lt;/b&gt;
-&lt;b&gt;發現&lt;/b&gt;一個法術。將其變形為相同消耗的3/3武器，每次攻擊都會施放該法術</zhTW>
+&lt;b&gt;發現&lt;/b&gt;一個法術。將其變形為相同消耗的3/3武器，每次攻擊
+都會施放該法術</zhTW>
 	</Tag>
 	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
 		<deDE>Archaedas wurde Azeroths erster Verzaubererschmied, nachdem die Titanen Material für die Gildenbank abbauten und dann einige Erweiterungen lang im Urlaub waren.</deDE>
@@ -53511,6 +53514,7 @@ Transforma a los esbirros adyacentes en una copia de este.</esES>
 	<Tag enumID="203" name="RARITY" type="Int" value="1"/>
 	<Tag enumID="218" name="BATTLECRY" type="Int" value="1"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BE_094" ID="129805" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -53819,28 +53823,27 @@ _с &lt;b&gt;«Божественным щитом»&lt;/b&gt;.</ruRU>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>&lt;b&gt;Spott&lt;/b&gt;. &lt;b&gt;Kampfschrei:&lt;/b&gt; Mischt für jeden Heiligzauber in Eurem Deck eine Kopie ein, die &lt;b&gt;beim Ziehen gewirkt&lt;/b&gt; wird.</deDE>
-		<enUS>&lt;b&gt;Taunt&lt;/b&gt;. &lt;b&gt;Battlecry:&lt;/b&gt; For each Holy spell in your deck, shuffle in a copy with &lt;b&gt;Cast when Drawn&lt;/b&gt;.</enUS>
-		<esES>&lt;b&gt;Provocar&lt;/b&gt;, &lt;b&gt;Grito de batalla:
-&lt;/b&gt; Por cada hechizo Sagrado de tu_mazo, mete una copia con &lt;b&gt;Se_lanza al robarlo&lt;/b&gt;.</esES>
+		<enUS>&lt;b&gt;Taunt&lt;/b&gt;. &lt;b&gt;Battlecry:&lt;/b&gt; For each Holy spell in your deck, shuffle in a copy with &lt;b&gt;Casts When Drawn&lt;/b&gt;.</enUS>
+		<esES>&lt;b&gt;Provocar&lt;/b&gt;, &lt;b&gt;Grito de batalla:&lt;/b&gt;
+Por cada hechizo Sagrado de tu_mazo, mete una copia con &lt;b&gt;Se_lanza al robarlo&lt;/b&gt;.</esES>
 		<esMX>&lt;b&gt;Provocación&lt;/b&gt;.
-&lt;b&gt;Grito de batalla:&lt;/b&gt; por cada hechizo Sagrado que tengas en tu mazo, coloca una copia con &lt;b&gt;Se_juega al robarlo&lt;/b&gt;.</esMX>
+&lt;b&gt;Grito de batalla:&lt;/b&gt; por cada hechizo Sagrado que tengas en tu mazo, coloca una copia con &lt;b&gt;Se_juega al robarla&lt;/b&gt;.</esMX>
 		<frFR>&lt;b&gt;Provocation&lt;/b&gt;
 &lt;b&gt;Cri de guerre_:&lt;/b&gt; pour chaque sort du_sacré dans votre deck, y place une copie avec &lt;b&gt;Jouée quand piochée&lt;/b&gt;.</frFR>
-		<itIT>&lt;b&gt;Provocazione&lt;/b&gt;.
-&lt;b&gt;Grido di Battaglia:&lt;/b&gt; per ogni Magia Sacra
- nel tuo mazzo, mette una copia con &lt;b&gt;Lancio Quando Pescata&lt;/b&gt; nel tuo mazzo.</itIT>
+		<itIT>&lt;b&gt;Provocazione&lt;/b&gt;. &lt;b&gt;Grido di Battaglia:&lt;/b&gt; per ogni Magia Sacra nel tuo mazzo, mette una copia di questa carta con &lt;b&gt;Lancio Quando Pescata&lt;/b&gt; nel tuo mazzo.</itIT>
 		<jaJP>[x]&lt;b&gt;挑発&lt;/b&gt;、&lt;b&gt;雄叫び:&lt;/b&gt;
 自分のデッキの神聖呪文
 それぞれのコピー1枚を
 &lt;b&gt;自動詠唱&lt;/b&gt;付きで
 デッキに混ぜる。</jaJP>
-		<koKR>[x]&lt;b&gt;도발&lt;/b&gt;, &lt;b&gt;전투의 함성:&lt;/b&gt;
+		<koKR>[x]&lt;b&gt;도발&lt;/b&gt;, &lt;b&gt;전투의 함성&lt;/b&gt;:
 내 덱에 있는 각각의 신성 주문을
 &lt;b&gt;뽑을 때 시전&lt;/b&gt;이 있는 주문으로
 복사하여 섞어 넣습니다.</koKR>
 		<plPL>&lt;b&gt;Prowokacja&lt;/b&gt;
 &lt;b&gt;Okrzyk bojowy:&lt;/b&gt; Za każde zaklęcie_Świętości w_twojej_talii wtasuj_jego_kopię_z_efektem &lt;b&gt;Zagraj_po_dobraniu&lt;/b&gt;.</plPL>
-		<ptBR>&lt;b&gt;Provocar&lt;/b&gt;. &lt;b&gt;Grito de Guerra:&lt;/b&gt; Embaralhe uma cópia com &lt;b&gt;Lançado ao Comprar&lt;/b&gt; de cada feitiço Sagrado no seu_deck.</ptBR>
+		<ptBR>&lt;b&gt;Provocar&lt;/b&gt;. &lt;b&gt;Grito de Guerra:&lt;/b&gt;
+Coloque uma cópia com &lt;b&gt;Lançado ao Comprar&lt;/b&gt; de cada feitiço Sagrado no seu_deck.</ptBR>
 		<ruRU>&lt;b&gt;Провокация&lt;/b&gt;. &lt;b&gt;Боевой клич:&lt;/b&gt;
 вы замешиваете в колоду копии всех заклинаний Света в ней. Они &lt;b&gt;разыгрываются при взятии&lt;/b&gt;.</ruRU>
 		<thTH>&lt;b&gt;ยั่วยุ&lt;/b&gt;_&lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_สำหรับเวทมนตร์[b]ศักดิ์สิทธิ์แต่ละใบในเด็คคุณ สับก๊อปปี้ที่มี_&lt;b&gt;ร่ายเมื่อจั่วได้&lt;/b&gt;_ของ[b]เวทมนตร์นั้นหนึ่งใบเข้าเด็คคุณ</thTH>
@@ -53898,14 +53901,14 @@ _с &lt;b&gt;«Божественным щитом»&lt;/b&gt;.</ruRU>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>&lt;b&gt;Wird beim Ziehen gewirkt&lt;/b&gt;.</deDE>
-		<enUS>&lt;b&gt;Cast When Drawn&lt;/b&gt;.</enUS>
+		<enUS>&lt;b&gt;Casts When Drawn&lt;/b&gt;.</enUS>
 		<esES>&lt;b&gt;Se lanza al robarlo&lt;/b&gt;.</esES>
 		<esMX>&lt;b&gt;Se juega al robarla&lt;/b&gt;.</esMX>
 		<frFR>&lt;b&gt;Jouée quand piochée&lt;/b&gt;</frFR>
 		<itIT>&lt;b&gt;Lancio Quando Pescata&lt;/b&gt;.</itIT>
 		<jaJP>&lt;b&gt;自動詠唱&lt;/b&gt;</jaJP>
 		<koKR>&lt;b&gt;뽑을 때 시전&lt;/b&gt;</koKR>
-		<plPL>&lt;b&gt;Zagraj po dobraniu&lt;/b&gt;.</plPL>
+		<plPL>&lt;b&gt;Zagraj_po_dobraniu&lt;/b&gt;.</plPL>
 		<ptBR>&lt;b&gt;Lançado ao Comprar&lt;/b&gt;.</ptBR>
 		<ruRU>&lt;b&gt;Разыгрывается при взятии&lt;/b&gt;.</ruRU>
 		<thTH>&lt;b&gt;ร่ายเมื่อจั่วได้&lt;/b&gt;</thTH>
@@ -54081,7 +54084,10 @@ Zmniejsz_jego_koszt_o_(2).</plPL>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>&lt;b&gt;Kampfschrei&lt;/b&gt; und &lt;b&gt;Todesröcheln:&lt;/b&gt;&amp; Verleiht benachbarten Dienern +2/+2.</deDE>
 		<enUS>&lt;b&gt;Battlecry and Deathrattle:&lt;/b&gt;&amp; Give adjacent minions +2/+2.</enUS>
-		<esES>&lt;b&gt;Grito de batalla y Último aliento:&lt;/b&gt;&amp; Otorga +2/+2 a los esbirros adyacentes.</esES>
+		<esES>&lt;b&gt;Grito de batalla y
+Último aliento:&lt;/b&gt;
+&amp; Otorga +2/+2 a los
+esbirros adyacentes.</esES>
 		<esMX>&lt;b&gt;Grito de batalla y Estertor:&lt;/b&gt;&amp; otorga +2/+2 a los esbirros adyacentes.</esMX>
 		<frFR>&lt;b&gt;Cri de guerre et Râle d’agonie_:&lt;/b&gt;&amp; donne +2/+2 aux serviteurs adjacents.</frFR>
 		<itIT>&lt;b&gt;Grido di Battaglia&lt;/b&gt; e &lt;b&gt;Rantolo di Morte:&lt;/b&gt;&amp; fornisce +2/+2 ai servitori adiacenti.</itIT>
@@ -55684,7 +55690,6 @@ che giochi ne ripete l'effetto!)&lt;/i&gt;</itIT>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="6"/>
-	<Tag enumID="362" name="AURA" type="Int" value="1"/>
 	<Tag enumID="976" name="ENCHANTMENT_INVISIBLE" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BE_222" ID="130403" version="2">
@@ -55718,7 +55723,7 @@ juegues repite esto!)&lt;/i&gt;.</esES>
 che giochi ne ripete l'effetto!)&lt;/i&gt;</itIT>
 		<jaJP>[x]&lt;b&gt;生命奪取&lt;/b&gt;を持つ3/4の
 「ヴォイドウィング」を
-1体召喚する。
+2体召喚する。
 &lt;i&gt;（次に使う影呪文で
 これを繰り返す！）&lt;/i&gt;</jaJP>
 		<koKR>[x]&lt;b&gt;생명력 흡수&lt;/b&gt; 능력이 있는
@@ -55937,15 +55942,17 @@ $3ダメージを与える。
 		<zhTW>黑暗帝國之刃</zhTW>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
-		<deDE>Wenn Ihr einen Schattenzauber gewirkt habt, erleidet der Feind am Ende Eures Zuges Erschöpfung. Ansonsten erleidet Ihr sie.</deDE>
+		<deDE>Wenn Ihr einen Schattenzauber gewirkt habt, erleidet der Feind am Ende Eures Zuges Erschöpfung.
+Ansonsten erleidet Ihr sie.</deDE>
 		<enUS>[x]At the end of your turn, if you
 have cast a Shadow spell,
-the enemy takes fatigue.
+the enemy takes Fatigue.
 Otherwise you do.</enUS>
 		<esES>Al final de tu turno, si has_lanzado un hechizo de_las_Sombras, el enemigo recibe_fatiga. Si no, la_recibes tú.</esES>
-		<esMX>Al final de tu turno, si has lanzado un hechizo de las Sombras, el enemigo obtiene fatiga. De lo contrario, tú la obtienes.</esMX>
+		<esMX>Al final de tu turno, si has lanzado un hechizo de las Sombras, el enemigo obtiene Fatiga. De lo contrario, tú la obtienes.</esMX>
 		<frFR>À la fin de votre tour, si vous avez lancé un sort d’ombre, votre adversaire subit un effet de fatigue. Sinon, c’est vous qui le subissez.</frFR>
-		<itIT>Alla fine del tuo turno, se hai lanciato una Magia d'Ombra, il nemico subisce Fatica. Altrimenti, la subisci tu.</itIT>
+		<itIT>Alla fine del tuo turno,
+se hai lanciato una Magia d'Ombra, il nemico subisce Fatica. Altrimenti, la subisci tu.</itIT>
 		<jaJP>[x]自分のターンの終了時
 自分が影呪文を使っていたら
 その敵が疲労を受ける。
@@ -55953,7 +55960,7 @@ Otherwise you do.</enUS>
 自分が受ける。</jaJP>
 		<koKR>내 턴이 끝날 때, 내가 암흑 주문을 시전했으면 적이 탈진합니다. 시전하지 않았으면 내가 탈진합니다.</koKR>
 		<plPL>Na koniec twojej tury, jeśli_udało_ci_się rzucić zaklęcie_Cienia, wróg_otrzymuje obrażenia za_zmęczenie. W_przeciwnym_razie ty_je_otrzymujesz.</plPL>
-		<ptBR>No final do seu turno, se você lançou um feitiço de Sombra, o inimigo sofre fadiga. Do contrário, você sofre.</ptBR>
+		<ptBR>No final do seu turno, se você lançou um feitiço de Sombra, o inimigo sofre Fadiga. Do contrário, você sofre.</ptBR>
 		<ruRU>[x]Если вы применили заклинание
 Тьмы, в конце вашего хода
 противник получает урон
@@ -56122,13 +56129,13 @@ Al final de tu_turno.</esMX>
 效果的手下</zhTW>
 	</Tag>
 	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
-		<deDE>Wir brauchen mehr Sand für dieses Werk. Welche sind noch mal die Kabel in die Wüste?</deDE>
-		<enUS>We need more sand for this build. What are the cords to the desert again?</enUS>
+		<deDE>Wir brauchen mehr Sand für dieses Werk. Wo lang geht es noch mal in die Wüste?</deDE>
+		<enUS>We need more sand for this build. What are the coords to the desert again?</enUS>
 		<esES>Necesitamos más arena_para este. ¿Cuáles eran las coordenadas del desierto?</esES>
 		<esMX>Necesitamos más arena para esta construcción. ¿Cuáles eran las coordenadas del desierto?</esMX>
 		<frFR>Il me faut plus de sable. Indiquez-moi le désert le plus proche.</frFR>
 		<itIT>Abbiamo bisogno di altra sabbia per plasmare questo coso. Quali erano le coordinate del deserto?</itIT>
-		<jaJP>この建築を完成させるには砂が足りないな。砂漠の座標、どこだっけ？</jaJP>
+		<jaJP>この建築を完成させるには砂が足りないな。砂漠までひとっ走りしてくれるか？</jaJP>
 		<koKR>이 건축물에는 모래가 더 필요한데. 사막 좌표가 뭐라고 했더라?</koKR>
 		<plPL>Z piachu powstałeś i w piach się obrócisz.</plPL>
 		<ptBR>Precisamos de mais areia para essa construção. Quais são as coordenadas do deserto mesmo?</ptBR>
@@ -59227,6 +59234,7 @@ _израсходованной броне.</ruRU>
 	<Tag enumID="218" name="BATTLECRY" type="Int" value="1"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag enumID="535" name="QUEST_PROGRESS_TOTAL" type="Int" value="2"/>
+	<Tag enumID="1932" name="HAS_DIAMOND_QUALITY" type="Int" value="1"/>
 	<ReferencedTag enumID="190" name="TAUNT" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BE_557e2" ID="132158" version="2">
@@ -61269,7 +61277,7 @@ Grito de batalla:&lt;/b&gt; roba dos_cartas.</esMX>
 		<plPL>Kosztuje (2) mniej za_każdą_kartę_z_&lt;b&gt;Kombinacją&lt;/b&gt; zagraną_w_tej_turze.
 &lt;b&gt;Okrzyk bojowy:&lt;/b&gt; Dobierz_2_karty.</plPL>
 		<ptBR>Custa (2) a menos para cada card de &lt;b&gt;Combo&lt;/b&gt; jogado neste turno. &lt;b&gt;Grito de Guerra:&lt;/b&gt; Compre 2 cards.</ptBR>
-		<ruRU>Стоит на (2) меньше за каждую карту с &lt;b&gt;серией приемов&lt;/b&gt;, разыгранную на этом ходу. &lt;b&gt;Боевой клич:&lt;/b&gt; вы берете 2 карты.</ruRU>
+		<ruRU>Стоит на (2) меньше за каждую карту с &lt;b&gt;«Серией приемов»&lt;/b&gt;, разыгранную на этом ходу. &lt;b&gt;Боевой клич:&lt;/b&gt; вы берете 2 карты.</ruRU>
 		<thTH>ค่าร่ายลดลง_(2)_ต่อการ์ด &lt;b&gt;คอมโบ&lt;/b&gt;_แต่ละใบที่เล่นในเทิร์นนี้ &lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_จั่วการ์ด_2_ใบ</thTH>
 		<zhCN>在本回合中每使用过一张&lt;b&gt;连击&lt;/b&gt;牌，本牌的法力值消耗便减少（2）点。&lt;b&gt;战吼：&lt;/b&gt;抽两张牌。</zhCN>
 		<zhTW>本回合打出的每張&lt;b&gt;連擊&lt;/b&gt;卡牌使消耗減少(2)。
@@ -61411,7 +61419,7 @@ ___3ダメージを与える。</jaJP>
 		<ptBR>Depois que você jogar
 um card de &lt;b&gt;Combo&lt;/b&gt;,&amp; cause_3_de dano a
 um inimigo aleatório.</ptBR>
-		<ruRU>После того как вы разыгрываете карту с &lt;b&gt;серией приемов&lt;/b&gt;,&amp; наносит 3 ед. урона
+		<ruRU>После того как вы разыгрываете карту с &lt;b&gt;«Серией приемов»&lt;/b&gt;,&amp; наносит 3 ед. урона
 случайному противнику.</ruRU>
 		<thTH>หลังจากคุณเล่นการ์ด_&lt;b&gt;คอมโบ&lt;/b&gt;&amp; สุ่มสร้างความเสียหาย 3_แต้มให้ศัตรูหนึ่งตัว</thTH>
 		<zhCN>在你使用一张&lt;b&gt;连击&lt;/b&gt;牌后，&amp;随机对一个敌人造成3点伤害。</zhCN>
@@ -61832,6 +61840,7 @@ custam (1) a mais.</ptBR>
 	<Tag enumID="203" name="RARITY" type="Int" value="3"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag enumID="362" name="AURA" type="Int" value="1"/>
+	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BE_729e" ID="132969" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -62135,19 +62144,19 @@ Todos tus esbirros infligen daño equivalente a su ataque a un enemigo aleatorio
 	</Tag>
 	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
 		<deDE>der überlebte. Während Kronn sich noch die Wunden leckte, plante Y’Shaarj bereits seine Rache. Therazane und Neptulon</deDE>
-		<enUS>to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therezane and Neptulon</enUS>
-		<esES>que sobrevivió. Mientras Kronn se curaba las heridas, Y'Shaarj planeaba su revancha. Therezane y Neptulon</esES>
+		<enUS>to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therazane and Neptulon</enUS>
+		<esES>que sobrevivió. Mientras Kronn se curaba las heridas, Y'Shaarj planeaba su revancha. Therazane y Neptulon</esES>
 		<esMX>que sobrevivió. Mientras él se recuperaba de sus heridas, Y'Shaarj planeó su venganza. Therazane y Neptulon</esMX>
 		<frFR>Vingt géants de pierre furent envoyés pour tuer Soggoth le Rampant. Kronn, le plus grand d’entre eux, fut le seul à y parvenir.</frFR>
-		<itIT>a sopravvivere. Mentre Kronn curava le sue ferite, Y'Shaarj pianificava la sua vendetta. Therezane e Neptulon</itIT>
+		<itIT>a sopravvivere. Mentre Kronn curava le sue ferite, Y'Shaarj pianificava la sua vendetta. Therazane e Neptulon</itIT>
 		<jaJP>生き残った。クロンが傷を手当てしている間に、ヤシャラージュは復讐を企てた。セラゼインとネプチュロンは</jaJP>
 		<koKR>살아남았다. 크론이 상처를 돌보는 동안, 이샤라즈는 복수를 계획했다. 테라제인과 넵튤론은</koKR>
 		<plPL>Gdy Kronn leczył rany, Y'Shaarj zaczął knuć zemstę.</plPL>
 		<ptBR>a sobreviver. Enquanto Kronn cuidava dos ferimentos, Y'Shaarj tramava sua vingança. Therazane e Neptulon</ptBR>
 		<ruRU>пережил эту битву. Пока Кронн залечивал раны, И'Шарадж готовил свою месть. Теразан и Нептулон</ruRU>
-		<thTH>ที่รอดชีวิตกลับมาได้ ในขณะที่กรอนน์รักษาบาดแผล ยาชาราจก็เตรียมชำระแค้น เธราเซนและเนปจูลอน</thTH>
+		<thTH>ที่รอดชีวิตกลับมาได้ ในขณะที่กรอนน์[b]รักษาบาดแผล ยาชาราจก็เตรียมชำระแค้น เธราเซนและเนปจูลอน</thTH>
 		<zhCN>的幸存者。趁克洛恩疗伤之时，亚煞极谋划着它的复仇。塞拉赞恩和耐普图隆</zhCN>
-		<zhTW>to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therezane and Neptulon</zhTW>
+		<zhTW>to survive. As Kronn tended to his wounds, Y'Shaarj plotted its revenge. Therazane and Neptulon</zhTW>
 	</Tag>
 	<Tag enumID="342" name="ARTISTNAME" type="String">Nicola Saviori</Tag>
 	<Tag enumID="45" name="HEALTH" type="Int" value="6"/>
@@ -62605,6 +62614,43 @@ ability to trigger.</enUS>
 	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 	<Tag enumID="4911" name="OLD_GOD_CTHUN_TOOLTIP" type="Int" value="1"/>
 </Entity>
+<Entity CardID="BE_771e" ID="136883" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Tentakelgepeitscht</deDE>
+		<enUS>Tentacle Lashed</enUS>
+		<esES>Latigazo de tentáculo</esES>
+		<esMX>Latigazo de tentáculo</esMX>
+		<frFR>Fouettement tentaculaire</frFR>
+		<itIT>Sferzata Tentacolare</itIT>
+		<jaJP>触手の鞭被害</jaJP>
+		<koKR>촉수 채찍질</koKR>
+		<plPL>Mackowe biczowanie</plPL>
+		<ptBR>Chicoteado com tentáculos</ptBR>
+		<ruRU>Удар щупальцем</ruRU>
+		<thTH>แส้รยางค์ฟาด</thTH>
+		<zhCN>触须鞭刺</zhCN>
+		<zhTW>觸鬚鞭擊</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>Kosten verringert.</deDE>
+		<enUS>Reduced Cost.</enUS>
+		<esES>Coste reducido.</esES>
+		<esMX>Costo reducido.</esMX>
+		<frFR>Coût réduit.</frFR>
+		<itIT>Costo ridotto.</itIT>
+		<jaJP>コスト減少。</jaJP>
+		<koKR>비용 감소</koKR>
+		<plPL>Zmniejszony koszt.</plPL>
+		<ptBR>Custo reduzido.</ptBR>
+		<ruRU>Стоимость уменьшена.</ruRU>
+		<thTH>ค่าร่ายลดลง</thTH>
+		<zhCN>法力值消耗减少。</zhCN>
+		<zhTW>減少消耗</zhTW>
+	</Tag>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="6"/>
+</Entity>
 <Entity CardID="BE_778" ID="131357" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Überwachen</deDE>
@@ -62761,9 +62807,9 @@ ______ミニオン1体を召喚する。</jaJP>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
 		<deDE>Solange diese Karte in Eurer Hand ist, wird sie verwandelt, nachdem Ihr eine Karte mit einer Rune ausgespielt habt.</deDE>
 		<enUS>While in your hand, this transforms after you play
-a card with a rune.</enUS>
+a card with a Rune.</enUS>
 		<esES>Mientras esté en tu mano, se transforma después de que juegues una carta con una runa.</esES>
-		<esMX>Mientras está en tu mano, se transforma después de que_juegas_una_carta_con una runa.</esMX>
+		<esMX>Mientras está en tu mano, se transforma después de que juegas una carta con una runa.</esMX>
 		<frFR>Ce serviteur se transforme lorsque vous jouez une carte avec une rune tant qu’il est dans_votre main.</frFR>
 		<itIT>Finché resta nella tua mano, si trasforma dopo che hai giocato una carta con una runa.</itIT>
 		<jaJP>[x]このカードが
@@ -62774,9 +62820,9 @@ a card with a rune.</enUS>
 		<koKR>[x]내 손에 있는 동안, 내가
 룬이 있는 카드를 낸 후에
 이 하수인이 변신합니다.</koKR>
-		<plPL>Gdy masz tę kartę w_ręce, przekształca_się po_zagraniu_karty z_runą.</plPL>
+		<plPL>Gdy masz tę kartę w_ręce, przekształca_się po_zagraniu karty_z_runą.</plPL>
 		<ptBR>Enquanto estiver na sua mão, este lacaio se transforma
-depois que você joga um
+depois que você jogar um
 card com uma runa.</ptBR>
 		<ruRU>Пока эта карта находится
 в руке, она превращается, когда вы разыгрываете
@@ -64649,7 +64695,7 @@ se lanza dos veces.</esES>
 		<koKR>세계를 여행하며 느조스가 더럽힌 숲을 몰아냈다. 그 지팡이는 위론,</koKR>
 		<plPL>2x/&quot;protO-Jpandaqr-eN&quot; + &quot;eht ,n/olv'u,Y yot nwod dessa1p saw kci)(ts gnikliaw KehWT . de5tpurr2oc d+a24h htoZ'N stsercofz neht egrfugp pot dlrobwmu ehtet</plPL>
 		<ptBR>2x/&quot;protO-Jpandaqr-eN&quot; + &quot;eht ,n/olv'u,Y yot nwod dessa1p saw kci)(ts ginkliaw KehWT . de5tpurr2oc d+a24h htoZ'N stsercofz neht egrfugp pot dlrobwmu ehtet</ptBR>
-		<ruRU>»Протопан12дареЛн« + ,нул-йщЮ ьсаляагтсяод ьтсозрт аштэ м4отъоП .атоЗ/'Н ын)ревкс то асел ьти(тс+Ци-чво ыьбс2отчт ,еуйр5иГм им,оучп</ruRU>
+		<ruRU>»Пьреоттвопан12да+уреЛн« + ,нйиу-л-йщЮ ьсамляагтсяод сьтсозрт аштэ м4отъоП .ато,З/'Н ын)ревкс то асел ьти(тсЦичо ыб2отч ,ур5иГм очп</ruRU>
 		<thTH>ฟราเยนิงก่ำของฟันซูมำทาปาวไม้เท้น ลอกแอะดางเทินโทกลั่วพ่างชะเลื้อ</thTH>
 		<zhCN>血2/”原几屈始熊猫-以1（人“+，珑）卡玉了给瓦5传次2+依杖24茨手，后滋此。林法森的戈蚀腐匹斯比佐姆恩化恶净，界特世游</zhCN>
 		<zhTW>2x/&quot;protO-Jpandaqr-eN&quot; + &quot;eht ,n/olv'u,Y yot nwod dessa1p saw kci)(ts gnikliaw KehWT . de5tpurr2oc d+a24h htoZ'N stsercofz neht egrfugp pot dlrobwmu ehtet</zhTW>
@@ -64688,7 +64734,7 @@ se lanza dos veces.</esES>
 		<esMX>Se lanza dos veces.</esMX>
 		<frFR>Se lance deux fois.</frFR>
 		<itIT>Viene lanciata due volte.</itIT>
-		<jaJP>2回使用される。</jaJP>
+		<jaJP>2回使用された。</jaJP>
 		<koKR>2번 시전됨</koKR>
 		<plPL>Rzucane dwukrotnie.</plPL>
 		<ptBR>Lançado duas vezes.</ptBR>
@@ -64724,10 +64770,10 @@ se lanza dos veces.</esES>
 &quot;&lt;b&gt;Deathrattle:&lt;/b&gt; Summon
 a 5/5 Bug with &lt;b&gt;Taunt&lt;/b&gt;.&quot;
 They cost (2).</enUS>
-		<esES>Obtienes dos plantas
-2/1 con &quot;&lt;b&gt;Último aliento:&lt;/b&gt;
-Invoca un bicho 5/5 con
-&lt;b&gt;Provocar&lt;/b&gt;&quot;. Cuestan (2)_cristales.</esES>
+		<esES>[x]Obtienes dos plantas 2/1
+con &quot;&lt;b&gt;Último aliento:&lt;/b&gt; Invoca un
+bicho 5/5 con &lt;b&gt;Provocar&lt;/b&gt;&quot;.
+Cuestan (2) cristales.</esES>
 		<esMX>Obtienes dos Plantas 2/1 con &quot;&lt;b&gt;Estertor:&lt;/b&gt; invoca un Insecto 5/5 con &lt;b&gt;Provocación&lt;/b&gt;&quot;. Cuestan (2).</esMX>
 		<frFR>Vous obtenez deux plantes_2/1 avec «_&lt;b&gt;Râle_d’agonie_:&lt;/b&gt; invoque un insecte_5/5 avec &lt;b&gt;Provocation&lt;/b&gt;._» Elles coûtent (2)_|4(cristal,cristaux).</frFR>
 		<itIT>Ottieni due piante 2/1 con &quot;&lt;b&gt;Rantolo di Morte:&lt;/b&gt; evoca un Insetto 5/5 con &lt;b&gt;Provocazione&lt;/b&gt;&quot;. Costano (2).</itIT>
@@ -66605,7 +66651,7 @@ que se mueva.</esES>
 	</Tag>
 	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
 		<deDE>Wollt Ihr wissen, warum das Internet schon wieder ausgefallen ist? Er hat mit dem Kabel gespielt!</deDE>
-		<enUS>Wanna know why you're internet went out again? It's because this ran off with the Cat Cable!</enUS>
+		<enUS>Wanna know why your internet went out again? It's because this ran off with the Cat Cable!</enUS>
 		<esES>Come todo tipo de chips, baterías y procesadores, pero_los transformadores le_sientan mal.</esES>
 		<esMX>¿Quieres saber por qué se cayó el internet otra vez? ¡Este gatito se enredó con el cable!</esMX>
 		<frFR>Si internet a encore sauté, c’est que le chat joue avec les câbles !</frFR>
@@ -66647,6 +66693,7 @@ que se mueva.</esES>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
 	<Tag enumID="203" name="RARITY" type="Int" value="1"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag enumID="1584" name="1" type="Int" value="1"/>
 	<Tag enumID="2542" name="1" type="Int" value="1"/>
 	<Tag enumID="4533" name="CRAFTABLE_OUTPUT_POWER" type="Int" value="1"/>
 	<Tag enumID="4548" name="1" type="Int" value="1"/>
@@ -66769,6 +66816,7 @@ Earned after completing the &lt;i&gt;Bow Down Mortals (Part 5)&lt;/i&gt; achieve
 完成成就&lt;i&gt;屈服吧，凡人（第5步）&lt;/i&gt;即可获得。</zhCN>
 		<zhTW>尤格，拋硬幣。完成&lt;i&gt;屈服吧，凡人！(第5部分)&lt;/i&gt;成就後獲得。</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Studio Hive</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -66812,23 +66860,86 @@ Earned after completing the &lt;i&gt;Bow Down Mortals (Part 5)&lt;/i&gt; achieve
 		<zhTW>在本回合獲得額外1顆法力水晶</zhTW>
 	</Tag>
 	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
-		<deDE>Kann bei Verfügbarkeit als &lt;i&gt;Schatz des Dunkelmond-Jahrmarkts&lt;/i&gt; erhalten werden.</deDE>
-		<enUS>Obtainable when available in &lt;i&gt;Darkmoon Faire Treasures&lt;/i&gt;.</enUS>
-		<esES>Se obtiene en los &lt;i&gt;Tesoros de la Feria
-de la Luna Negra&lt;/i&gt;
-cuando esté disponible.</esES>
-		<esMX>Se puede obtener cuando esté disponible en los &lt;i&gt;Tesoros Feria de la Luna Negra&lt;/i&gt;.</esMX>
-		<frFR>Cette carte s’obtient quand elle est disponible dans les &lt;i&gt;trésors de la foire de Sombrelune&lt;/i&gt;.</frFR>
-		<itIT>Ottenibile quando disponibile in &lt;i&gt;Tesori della Fiera di Lunacupa&lt;/i&gt;.</itIT>
-		<jaJP>「&lt;i&gt;ダークムーン・フェアの宝物&lt;/i&gt;」での提供時に入手可能。</jaJP>
-		<koKR>&lt;i&gt;다크문 축제 보물&lt;/i&gt;로 나올 때 획득 가능</koKR>
-		<plPL>Do zdobycia po udostępnieniu w_&lt;i&gt;Skarbach_Festynu_Lunomroku&lt;/i&gt;.</plPL>
-		<ptBR>Possível de adquirir quando disponível em &lt;i&gt;Tesouros da Feira de Negraluna&lt;/i&gt;.</ptBR>
-		<ruRU>Можно получить из &lt;i&gt;«Сокровищ Ярмарки Новолуния»&lt;/i&gt;.</ruRU>
-		<thTH>รับได้เมื่อเป็นรางวัลใน &lt;i&gt;สมบัติดาร์คมูนแฟร์&lt;/i&gt;</thTH>
-		<zhCN>可在&lt;i&gt;暗月宝藏&lt;/i&gt;活动期间获得。</zhCN>
-		<zhTW>於&lt;i&gt;暗月馬戲團寶藏&lt;/i&gt;上架時可獲得。</zhTW>
+		<deDE>Öffnet Eure Augen und Taschen_... Kann bei Verfügbarkeit als &lt;i&gt;Schatz des Dunkelmond-Jahrmarkts&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Open your eyes and your purses...
+Obtainable when available in &lt;i&gt;Darkmoon Faire Treasures&lt;/i&gt;.</enUS>
+		<esES>Abrid los ojos y los bolsillos... Se obtiene en los &lt;i&gt;Tesoros_de la Feria de la Luna Negra&lt;/i&gt; cuando esté disponible.</esES>
+		<esMX>Abran los ojos y los bolsillos... Se puede obtener cuando esté disponible en los &lt;i&gt;Tesoros Feria de la Luna Negra&lt;/i&gt;.</esMX>
+		<frFR>Ouvrez grand les yeux et votre bourse… Cette carte s’obtient quand elle est disponible dans les &lt;i&gt;trésors de la foire de Sombrelune&lt;/i&gt;.</frFR>
+		<itIT>Aprite i vostri occhi e i vostri portafogli... Ottenibile quando disponibile in &lt;i&gt;Tesori della Fiera di Lunacupa&lt;/i&gt;.</itIT>
+		<jaJP>目と財布を開くのだ…「&lt;i&gt;ダークムーン・フェアの宝物&lt;/i&gt;」での販売時に入手可能。</jaJP>
+		<koKR>눈을 뜨고 지갑을 여세요... &lt;i&gt;다크문 축제 보물&lt;/i&gt;로 나올 때 획득 가능</koKR>
+		<plPL>Otwórzcie oczy i_swoje sakiewki… Do zdobycia po udostępnieniu w_&lt;i&gt;Skarbach_Festynu_Lunomroku&lt;/i&gt;.</plPL>
+		<ptBR>Abram seus olhos e seus bolsos... Possível de adquirir quando disponível em &lt;i&gt;Tesouros da Feira de_Negraluna&lt;/i&gt;.</ptBR>
+		<ruRU>Открывайте глаза и кошельки... Можно получить из &lt;i&gt;«Сокровищ Ярмарки Новолуния»&lt;/i&gt;.</ruRU>
+		<thTH>จงเปิดตาและกระเป๋าสตางค์... รับได้เมื่อเป็นรางวัลใน &lt;i&gt;สมบัติดาร์คมูนแฟร์&lt;/i&gt;</thTH>
+		<zhCN>打开你的眼界……还有钱包……
+可在&lt;i&gt;暗月宝藏&lt;/i&gt;活动期间获得。</zhCN>
+		<zhTW>打開你的眼睛，也打開你的錢包…於&lt;i&gt;暗月馬戲團寶藏&lt;/i&gt;上架時可獲得。</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Vladimir Kafanov</Tag>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
+	<Tag enumID="2088" name="COIN_CARD" type="Int" value="1"/>
+</Entity>
+<Entity CardID="BE_COIN4" ID="136071" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Die Münze</deDE>
+		<enUS>The Coin</enUS>
+		<esES>La moneda</esES>
+		<esMX>La moneda</esMX>
+		<frFR>La pièce</frFR>
+		<itIT>Moneta</itIT>
+		<jaJP>コイン</jaJP>
+		<koKR>동전 한 닢</koKR>
+		<plPL>Moneta</plPL>
+		<ptBR>A Moeda</ptBR>
+		<ruRU>Монетка</ruRU>
+		<thTH>เหรียญ</thTH>
+		<zhCN>幸运币</zhCN>
+		<zhTW>幸運幣</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>Erhaltet 1_Manakristall nur für diesen Zug.</deDE>
+		<enUS>Gain 1 Mana Crystal this turn only.</enUS>
+		<esES>Obtienes 1 cristal de_maná solo para_este_turno.</esES>
+		<esMX>Obtienes 1 Cristal de_maná solo en este_turno.</esMX>
+		<frFR>Vous gagnez 1_cristal de mana pendant ce tour uniquement.</frFR>
+		<itIT>Ottieni 1 Cristallo di Mana solo per questo turno.</itIT>
+		<jaJP>[x]このターンの間のみ
+マナクリスタルを
+1つ獲得する。</jaJP>
+		<koKR>이번 턴에만 마나 수정을 1개 얻습니다.</koKR>
+		<plPL>Otrzymujesz_1_kryształ_many tylko_w_tej_turze.</plPL>
+		<ptBR>Receba 1 Cristal de Mana somente neste_turno.</ptBR>
+		<ruRU>Вы получаете 1_дополнительный кристалл маны
+до конца хода.</ruRU>
+		<thTH>ได้รับคริสตัลมานา 1_อันในเทิร์นนี้เท่านั้น</thTH>
+		<zhCN>在本回合中，获得一个
+法力水晶。</zhCN>
+		<zhTW>在本回合獲得額外1顆法力水晶</zhTW>
+	</Tag>
+	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
+		<deDE>Verderbnis ist eine eigene Währung. Kann bei Verfügbarkeit als &lt;i&gt;Schatz des Dunkelmond-Jahrmarkts&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Corruption is a currency all its own.
+Obtainable when available in &lt;i&gt;Darkmoon Faire Treasures&lt;/i&gt;.</enUS>
+		<esES>La corrupción es una moneda
+en sí. Se obtiene en los &lt;i&gt;Tesoros_de la Feria de la Luna Negra&lt;/i&gt; cuando esté disponible.</esES>
+		<esMX>La corrupción es moneda corriente. Se puede obtener cuando esté disponible en los &lt;i&gt;Tesoros Feria de la Luna Negra&lt;/i&gt;.</esMX>
+		<frFR>La corruption est une monnaie à part entière. Cette carte s’obtient quand elle est disponible dans les &lt;i&gt;trésors de la foire de Sombrelune&lt;/i&gt;.</frFR>
+		<itIT>La Corruzione è una valuta che ha corso proprio. Ottenibile quando disponibile in &lt;i&gt;Tesori della Fiera di Lunacupa&lt;/i&gt;.</itIT>
+		<jaJP>腐敗も通貨のうちだ。「&lt;i&gt;ダークムーン・フェアの宝物&lt;/i&gt;」での提供時に入手可能。</jaJP>
+		<koKR>타락은 그 자체로 일종의 화폐입니다. &lt;i&gt;다크문 축제 보물&lt;/i&gt;로 나올 때 획득 가능</koKR>
+		<plPL>Splugawienie to waluta sama w sobie. Do zdobycia po udostępnieniu w_&lt;i&gt;Skarbach_Festynu_Lunomroku&lt;/i&gt;.</plPL>
+		<ptBR>Corrupção é um tipo de moeda. Possível de adquirir quando disponível em &lt;i&gt;Tesouros da Feira de_Negraluna&lt;/i&gt;.</ptBR>
+		<ruRU>Порча тоже может служить валютой. Можно получить из &lt;i&gt;«Сокровищ Ярмарки Новолуния»&lt;/i&gt;.</ruRU>
+		<thTH>อิทธิพลครอบงำก็มีมูลค่าของมันเอง รับได้เมื่อเป็นรางวัลใน &lt;i&gt;สมบัติดาร์คมูนแฟร์&lt;/i&gt;</thTH>
+		<zhCN>腐蚀本身也是一种通货。
+可在&lt;i&gt;暗月宝藏&lt;/i&gt;活动期间获得。</zhCN>
+		<zhTW>腐化也是一種通貨。於&lt;i&gt;暗月馬戲團寶藏&lt;/i&gt;上架時可獲得。</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Studio Hive</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -67150,8 +67261,8 @@ $5ダメージを与える。
 		<koKR>하수인에게 피해를 $5 줍니다. 양옆으로 이어지며 하수인마다 피해가 1씩 감소합니다.</koKR>
 		<plPL>Zadaj_$5_pkt._obrażeń_stronnikowi. Efekt_przechodzi_w_lewo_i_w_prawo z_obrażeniami mniejszymi_o_1.</plPL>
 		<ptBR>Cause $5 de dano a um lacaio. Este efeito continua para a direita e esquerda com 1 a menos de dano.</ptBR>
-		<ruRU>[x]Наносит существу $5
-ед. урона. Затем поражает
+		<ruRU>[x]Наносит $5 ед. урона
+существу. Затем поражает
 соседние цели, нанося
 на 1 ед. урона меньше.</ruRU>
 		<thTH>สร้างความเสียหาย $5_แต้มให้มินเนี่ยนหนึ่งตัว ส่งต่อไปทางซ้ายและขวาด้วย[b]ความเสียหายที่ลดลง_1_แต้ม</thTH>
@@ -67275,36 +67386,36 @@ roba dos cartas. Después de que juegas una, descarta la otra.</esMX>
 		<zhTW>跟著走，沒問題的啦！</zhTW>
 	</Tag>
 	<Tag enumID="364" name="HOW_TO_EARN" type="LocString">
-		<deDE>Kann durch Teilnahme an einem Sonderevent erhalten werden.</deDE>
-		<enUS>Obtainable by participating in a special event.</enUS>
-		<esES>Se obtiene al participar en un evento especial.</esES>
-		<esMX>Se obtiene al participar en un evento especial.</esMX>
-		<frFR>S’obtient en participant à un évènement spécial.</frFR>
-		<itIT>Ottenibile partecipando a un evento speciale.</itIT>
-		<jaJP>スペシャルイベントへの参加で入手可能。</jaJP>
-		<koKR>특별 이벤트에 참여하여 획득 가능</koKR>
-		<plPL>Do zdobycia za udział w_wydarzeniu_specjalnym.</plPL>
-		<ptBR>Obtido ao participar de um evento especial.</ptBR>
-		<ruRU>Можно получить в ходе особого события.</ruRU>
-		<thTH>หาได้จากการเข้าร่วมกิจกรรมพิเศษ</thTH>
-		<zhCN>参与特殊活动以获得该奖励。</zhCN>
-		<zhTW>透過參加特殊活動取得。</zhTW>
+		<deDE>Kann aus Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable after opening a &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir tras abrir un sobre de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener después de abrir un paquete de cartas de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient après avoir ouvert un paquet de cartes du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile aprendo una busta di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」カードパックの開封後に獲得可能になる。</jaJP>
+		<koKR>&lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia przy otwarciu pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter após abrir um pacote de cards de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить из комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้หลังจากเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt;</thTH>
+		<zhCN>打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;卡牌包后可解锁。</zhCN>
+		<zhTW>開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》卡牌包才有機會取得。</zhTW>
 	</Tag>
 	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
-		<deDE>Kann durch Teilnahme an einem Sonderevent erhalten werden.</deDE>
-		<enUS>Obtainable by participating in a special event.</enUS>
-		<esES>Se obtiene al participar en un evento especial.</esES>
-		<esMX>Se obtiene al participar en un evento especial.</esMX>
-		<frFR>S’obtient en participant à un évènement spécial.</frFR>
-		<itIT>Ottenibile partecipando a un evento speciale.</itIT>
-		<jaJP>スペシャルイベントへの参加で入手可能。</jaJP>
-		<koKR>특별 이벤트에 참여하여 획득 가능</koKR>
-		<plPL>Do zdobycia za udział w_wydarzeniu_specjalnym.</plPL>
-		<ptBR>Obtido ao participar de um evento especial.</ptBR>
-		<ruRU>Можно получить в ходе особого события.</ruRU>
-		<thTH>หาได้จากการเข้าร่วมกิจกรรมพิเศษ</thTH>
-		<zhCN>参与特殊活动以获得该奖励。</zhCN>
-		<zhTW>透過參加特殊活動取得。</zhTW>
+		<deDE>Kann aus goldenen Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable after opening a golden &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir tras abrir un sobre dorado de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;</esES>
+		<esMX>Se puede obtener después de abrir un paquete de cartas dorado de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient après avoir ouvert un paquet de cartes dorées du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile aprendo una busta di carte Dorata di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」ゴールデンカードパックの開封後に獲得可能になる。</jaJP>
+		<koKR>황금 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia przy otwarciu złotego pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter após abrir um pacote dourado de cards de &lt;i&gt;Reinado dos Deuses_Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить из золотого комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้หลังจากเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; สีทอง</thTH>
+		<zhCN>打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;金色包后可解锁。</zhCN>
+		<zhTW>開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》黃金卡牌包才有機會取得。</zhTW>
 	</Tag>
 	<Tag enumID="342" name="ARTISTNAME" type="String">Max Grecke</Tag>
 	<Tag enumID="45" name="HEALTH" type="Int" value="2"/>
@@ -67338,6 +67449,557 @@ roba dos cartas. Después de que juegas una, descarta la otra.</esMX>
 	</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1941"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="6"/>
+</Entity>
+<Entity CardID="BE_EVENT_104" ID="132666" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Erstes Opfer der Verderbnis</deDE>
+		<enUS>The First Corrupted</enUS>
+		<esES>El primer corrompido</esES>
+		<esMX>El primer corrompido</esMX>
+		<frFR>Le premier corrompu</frFR>
+		<itIT>Il Primo Corrotto</itIT>
+		<jaJP>最初の変妖態</jaJP>
+		<koKR>최초의 타락한 자</koKR>
+		<plPL>Pierwszy Splugawieniec</plPL>
+		<ptBR>O Primeiro Corrompido</ptBR>
+		<ruRU>Первый зараженный</ruRU>
+		<thTH>ผู้ถูกครอบงำตนแรก</thTH>
+		<zhCN>最初的被腐蚀者</zhCN>
+		<zhTW>率先腐化者</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Kampfschrei:&lt;/b&gt; Wenn Ihr mit dieser Karte auf der Hand eine Karte mit höheren Kosten ausgespielt habt, &lt;b&gt;entdeckt&lt;/b&gt; Ihr eine &lt;b&gt;verderbte&lt;/b&gt; Karte aus der Vergangenheit.</deDE>
+		<enUS>[x]&lt;b&gt;Battlecry&lt;/b&gt;: If you've played a
+higher Cost card while holding
+this, &lt;b&gt;Discover&lt;/b&gt; any &lt;b&gt;Corrupted&lt;/b&gt;
+card from the past.</enUS>
+		<esES>&lt;b&gt;Grito de batalla:&lt;/b&gt;
+Si has jugado una_carta con un coste superior mientras tienes esta carta, &lt;b&gt;descubre&lt;/b&gt; una carta &lt;b&gt;corrupta&lt;/b&gt; del pasado.</esES>
+		<esMX>&lt;b&gt;Grito de batalla&lt;/b&gt;: si jugaste una carta de mayor costo mientras tenías esta carta en tu mano, &lt;b&gt;Devela&lt;/b&gt; cualquier carta &lt;b&gt;Corrupta&lt;/b&gt; del pasado.</esMX>
+		<frFR>&lt;b&gt;Cri de guerre_:&lt;/b&gt; si vous avez joué une_carte de coût supérieur avec_ce serviteur en main, vous_&lt;b&gt;découvrez&lt;/b&gt; une carte &lt;b&gt;corrompue&lt;/b&gt; du passé.</frFR>
+		<itIT>&lt;b&gt;Grido di Battaglia:&lt;/b&gt; se hai giocato una carta con un costo più alto mentre avevi questa carta in mano, &lt;b&gt;Rinvieni&lt;/b&gt; una carta con &lt;b&gt;Corruzione&lt;/b&gt; del passato.</itIT>
+		<jaJP>[x]&lt;b&gt;雄叫び:&lt;/b&gt;_これが手札にある間に
+自分がこれより高コストの
+カードを使用していた場合
+過去のあらゆるクラスの&lt;b&gt;変妖態&lt;/b&gt;
+カードから1枚を&lt;b&gt;発見&lt;/b&gt;する。</jaJP>
+		<koKR>&lt;b&gt;전투의 함성&lt;/b&gt;: 내 손에 있을 때 비용이 더 높은 카드를 냈으면, 과거의 &lt;b&gt;타락&lt;/b&gt;한 카드를 &lt;b&gt;발견&lt;/b&gt;합니다.</koKR>
+		<plPL>&lt;b&gt;Okrzyk bojowy:&lt;/b&gt; Jeśli mając tę_kartę_w_ręce, udało_ci_się zagrać kartę o_wyższym_koszcie, &lt;b&gt;Odkryj&lt;/b&gt;_dowolną_&lt;b&gt;splugawioną&lt;/b&gt; kartę_ z_przeszłości.</plPL>
+		<ptBR>&lt;b&gt;Grito de Guerra&lt;/b&gt;:
+Se você tiver jogado um card de Custo maior com este card na mão, &lt;b&gt;Descubra&lt;/b&gt; qualquer card &lt;b&gt;Corrompido&lt;/b&gt; do passado.</ptBR>
+		<ruRU>[x]&lt;b&gt;Боевой клич&lt;/b&gt;: если вы разыграли
+другую карту с более высокой
+стоимостью, пока эта карта у вас
+в руке, вы &lt;b&gt;раскапываете&lt;/b&gt; любую
+______карту из прошлого &lt;b&gt;под порчей&lt;/b&gt;.___</ruRU>
+		<thTH>&lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_ถ้าคุณเคยเล่นการ์ด[b]ค่าร่ายสูงกว่าขณะมีการ์ดนี้[b]อยู่ในมือ_&lt;b&gt;ค้นพบ&lt;/b&gt;_การ์ด_&lt;b&gt;ถูกครอบงำ&lt;/b&gt; จากอดีตแบบใดก็ได้หนึ่งใบ</thTH>
+		<zhCN>&lt;b&gt;战吼：&lt;/b&gt;如果你在本牌在你手中时使用过法力值消耗更高的牌，&lt;b&gt;发现&lt;/b&gt;一张来自过去的任意&lt;b&gt;已腐蚀&lt;/b&gt;的牌。</zhCN>
+		<zhTW>&lt;b&gt;戰吼：&lt;/b&gt;於此牌在手中時，若你打出了法力消耗更高的牌，&lt;b&gt;發現&lt;/b&gt;任意來自過去的&lt;b&gt;已腐化&lt;/b&gt;卡牌</zhTW>
+	</Tag>
+	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
+		<deDE>Ich konnte das Licht nicht sehen, bis ich &lt;b&gt;verderbt&lt;/b&gt; war. Und dann war es für mich nichts als erblindend.</deDE>
+		<enUS>I didn’t see the light until I was already &lt;b&gt;Corrupted&lt;/b&gt;. And by then, it was nothing to me but blinding.</enUS>
+		<esES>No vi la luz hasta que ya me había &lt;b&gt;corrompido&lt;/b&gt;. Y, entonces, lo único que hizo fue cegarme.</esES>
+		<esMX>No vi la luz hasta que ya estaba &lt;b&gt;Corrupto&lt;/b&gt;. Y para entonces, solo me cegaba.</esMX>
+		<frFR>« Je n’ai vu la Lumière qu’une fois que j’étais déjà &lt;b&gt;corrompu&lt;/b&gt;. Et à ce moment-là, elle n’était plus pour moi qu’un phénomène aveuglant. »</frFR>
+		<itIT>Prima della &lt;b&gt;Corruzione&lt;/b&gt; non vedevo la luce. Poi non ha fatto altro che accecarmi.</itIT>
+		<jaJP>ようやく光を目にした頃には、とっくに&lt;b&gt;変妖態&lt;/b&gt;になっていた。私にとって、ただただ眩しいだけだった。</jaJP>
+		<koKR>나는 &lt;b&gt;타락&lt;/b&gt;한 후에야 빛을 보았다. 그리고 그때는, 빛은 내 눈을 멀게 만들 뿐이었다.</koKR>
+		<plPL>Moje oczy dostrzegły Światłość dopiero, gdy dotknęło mnie &lt;b&gt;Splugawienie&lt;/b&gt;. A_wtedy mogła mnie jedynie oślepić.</plPL>
+		<ptBR>Não vi a Luz até já estar &lt;b&gt;Corrompido&lt;/b&gt;. E neste momento, ela apenas me cegou.</ptBR>
+		<ruRU>Я не видел света, пока меня не &lt;b&gt;заразила порча&lt;/b&gt;. После этого он начал меня слепить.</ruRU>
+		<thTH>ข้าไม่เคยเห็นแสงสว่างจน &lt;b&gt;ถูกครอบงำ&lt;/b&gt; มันไม่มีความหมายต่อข้านอกจาก[b]ความมืดบอด</thTH>
+		<zhCN>我直到被&lt;b&gt;腐蚀&lt;/b&gt;以后才见到光明。可那时候，光明对我来说，除了刺眼，什么都不是。</zhCN>
+		<zhTW>我一直到了&lt;b&gt;腐化&lt;/b&gt;之後，才看見那道光。到了那個時候，它對我來說就只是刺眼的光芒。</zhTW>
+	</Tag>
+	<Tag enumID="364" name="HOW_TO_EARN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」カードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub 1_tydzień po_jego zakończeniu przy_otwarciu pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; หลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;卡牌包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus goldenen Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a golden &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre dorado de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas dorado de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes dorées du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta Dorata di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」ゴールデンカードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 황금 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub przy_otwarciu złotego pakietu_kart &lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;, gdy od_końca wydarzenia upłynie tydzień.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards dourado de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из золотого комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; สีทองหลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;金色包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》黃金卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Danny Beck</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="4"/>
+	<Tag enumID="47" name="ATK" type="Int" value="2"/>
+	<Tag enumID="48" name="COST" type="Int" value="3"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1941"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="5"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="4"/>
+	<Tag enumID="218" name="BATTLECRY" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<ReferencedTag enumID="415" name="DISCOVER" type="Int" value="1"/>
+	<ReferencedTag enumID="1524" name="CORRUPT" type="Int" value="1"/>
+</Entity>
+<Entity CardID="BE_EVENT_105" ID="132665" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Gefallener Horusath</deDE>
+		<enUS>Fallen Horusath</enUS>
+		<esES>Horusath caído</esES>
+		<esMX>Horusath caído</esMX>
+		<frFR>Horusath déchu</frFR>
+		<itIT>Horusath Caduto</itIT>
+		<jaJP>墜ちたホルサス</jaJP>
+		<koKR>몰락한 호루사스</koKR>
+		<plPL>Upadły horusat</plPL>
+		<ptBR>Horusath Caído</ptBR>
+		<ruRU>Павший хорусат</ruRU>
+		<thTH>ฮอรุซาธร่วงหล่น</thTH>
+		<zhCN>堕落的霍鲁萨斯</zhCN>
+		<zhTW>墮落的侯魯薩斯</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Kampfschrei:&lt;/b&gt; Wenn Ihr in diesem_Spiel einen_&lt;b&gt;Alten_Gott&lt;/b&gt; ausgespielt habt, dreht das Rad von Yogg-Saron.</deDE>
+		<enUS>&lt;b&gt;Battlecry&lt;/b&gt;: If you've played an
+&lt;b&gt;Old God&lt;/b&gt; this game, spin the Wheel of Yogg-Saron.</enUS>
+		<esES>&lt;b&gt;Grito de batalla:&lt;/b&gt; Si has jugado un &lt;b&gt;Dios Antiguo&lt;/b&gt; en esta partida, gira la ruleta de Yogg-Saron.</esES>
+		<esMX>&lt;b&gt;Grito de batalla&lt;/b&gt;: si jugaste un &lt;b&gt;Dios antiguo&lt;/b&gt; en esta partida, gira la Rueda_de_Yogg-Saron.</esMX>
+		<frFR>&lt;b&gt;Cri de guerre_:&lt;/b&gt; fait tourner la roue de Yogg-Saron si vous avez joué un &lt;b&gt;Dieu très ancien&lt;/b&gt; pendant cette partie.</frFR>
+		<itIT>&lt;b&gt;Grido di Battaglia:&lt;/b&gt; se hai giocato un &lt;b&gt;Dio Antico&lt;/b&gt; in questa partita, gira la Ruota di Yogg-Saron.</itIT>
+		<jaJP>[x]&lt;b&gt;雄叫び:&lt;/b&gt;
+自分がこの対戦で&lt;b&gt;旧神&lt;/b&gt;を
+使用していた場合
+「ヨグ＝サロンの車輪」を
+________回す。</jaJP>
+		<koKR>&lt;b&gt;전투의 함성&lt;/b&gt;: 이번 게임에서
+&lt;b&gt;고대 신&lt;/b&gt;을 냈으면, 요그사론의_수레바퀴를 돌립니다.</koKR>
+		<plPL>&lt;b&gt;Okrzyk bojowy:&lt;/b&gt;
+Jeśli_udało_ci_się zagrać w_tej_grze_&lt;b&gt;Przedwiecznego_Boga&lt;/b&gt;, zakręć_Kołem_[x]Yogg-Sarona.</plPL>
+		<ptBR>&lt;b&gt;Grito de Guerra&lt;/b&gt;:
+Se você tiver jogado um &lt;b&gt;Deus Antigo&lt;/b&gt; nesta partida, gire a Roda de Yogg-Saron.</ptBR>
+		<ruRU>&lt;b&gt;Боевой клич&lt;/b&gt;: если вы разыграли &lt;b&gt;Древнего бога&lt;/b&gt; в этом матче, вы крутите колесо_Йогг-Сарона.</ruRU>
+		<thTH>[x]&lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_ถ้าคุณเคยเล่น
+&lt;b&gt;เทพโบราณ&lt;/b&gt;_ในเกมนี้_หมุน
+วงล้อของย็อกก์-ซารอน</thTH>
+		<zhCN>&lt;b&gt;战吼：&lt;/b&gt;在本局对战中，如果你使用过&lt;b&gt;古神&lt;/b&gt;，转动尤格-萨隆的命运之轮。</zhCN>
+		<zhTW>&lt;b&gt;戰吼：&lt;/b&gt;若你在本賽局已打出一個&lt;b&gt;古神&lt;/b&gt;，轉動尤格薩輪</zhTW>
+	</Tag>
+	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
+		<deDE>Ich hab das Rad später einem exzentrischen Gnom verkauft, der eine Art Fanclub auf der Dunkelmond-Insel gründen wollte.</deDE>
+		<enUS>Eventully sold the wheel to an eccentric gnome looking to start up some kind of fan club over on Darkmoon Isle.</enUS>
+		<esES>La rueda acabó vendida a un gnomo excéntrico que quería fundar una especie de club de fans en la isla Luna Negra.</esES>
+		<esMX>Terminó vendiéndole la rueda a un gnomo excéntrico que quería abrir una especie de club de fans en la Isla Luna Negra.</esMX>
+		<frFR>J’ai fini par vendre la roue à un Gnome excentrique qui comptait monter une sorte de fan-club sur l’île de Sombrelune.</frFR>
+		<itIT>Alla fine, ho venduto la ruota a uno Gnomo eccentrico che voleva avviare una specie di club sull'Isola di Lunacupa.</itIT>
+		<jaJP>この車輪は後に、ダークムーン島でなんらかのファンクラブを創設しようとしていた変わり者のノームに売ることになる。</jaJP>
+		<koKR>훗날, 다크문 섬에서 무슨 팬 클럽을 시작하려 한다는 괴짜 노움에게 원반을 팔았습니다.</koKR>
+		<plPL>W końcu koło kupił ode_mnie ekscentryczny gnom, który chciał założyć jakiś fanklub na_Wyspie_Lunomroku.</plPL>
+		<ptBR>Acabei vendendo a roda pra um gnomo excêntrico que queria começar um fã clube na Ilha de_Negraluna.</ptBR>
+		<ruRU>В конце концов он продал свое колесо одному эксцентричному гному, который собрал что-то типа фан-клуба на острове Новолуния.</ruRU>
+		<thTH>สุดท้ายเขาขายวงล้อให้กับโนมจิตป่วน[b]ผู้ต้องการก่อตั้งแฟนคลับอะไรสักอย่าง[b]ที่เกาะดาร์คมูน</thTH>
+		<zhCN>后来把那个大转轮卖给了一个古怪的侏儒，他好像要在暗月岛上开个什么粉丝俱乐部之类的东西。</zhCN>
+		<zhTW>最後我把這個輪子賣給一個古怪的地精，他打算在暗月島那邊成立某種粉絲俱樂部。</zhTW>
+	</Tag>
+	<Tag enumID="364" name="HOW_TO_EARN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」カードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub 1_tydzień po_jego zakończeniu przy_otwarciu pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; หลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;卡牌包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus goldenen Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a golden &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre dorado de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas dorado de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes dorées du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta Dorata di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」ゴールデンカードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 황금 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub przy_otwarciu złotego pakietu_kart &lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;, gdy od_końca wydarzenia upłynie tydzień.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards dourado de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из золотого комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; สีทองหลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;金色包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》黃金卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Gabor Szikszai</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="6"/>
+	<Tag enumID="47" name="ATK" type="Int" value="6"/>
+	<Tag enumID="48" name="COST" type="Int" value="6"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1941"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="4"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="4"/>
+	<Tag enumID="218" name="BATTLECRY" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<ReferencedTag enumID="4993" name="1" type="Int" value="1"/>
+</Entity>
+<Entity CardID="BE_EVENT_106" ID="132663" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Arkanes Siegel</deDE>
+		<enUS>Arcane Seal</enUS>
+		<esES>Sello Arcano</esES>
+		<esMX>Sello arcano</esMX>
+		<frFR>Sceau arcanique</frFR>
+		<itIT>Sigillo Arcano</itIT>
+		<jaJP>魔力の封印</jaJP>
+		<koKR>비전 문장</koKR>
+		<plPL>Tajemna pieczęć</plPL>
+		<ptBR>Selo Arcano</ptBR>
+		<ruRU>Чародейская печать</ruRU>
+		<thTH>ผนึกมนตรา</thTH>
+		<zhCN>奥术封印</zhCN>
+		<zhTW>秘法印記</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>Erhaltet einen leeren Manakristall. Wenn C’Thun zu Beginn in Eurem Deck war, könnt Ihr eine seiner Fähigkeiten auslösen.</deDE>
+		<enUS>[x]Gain an empty Mana Crystal.
+If C'Thun started in
+your deck, choose one of
+its abilities to trigger.</enUS>
+		<esES>Obtienes un cristal de maná vacío.
+Si C'Thun estaba en tu mazo inicial, elige una de sus habilidades para_activarla.</esES>
+		<esMX>Obtienes un Cristal de maná vacío. Si C'Thun ha comenzado en tu mazo, elige una de sus habilidades para_activarla.</esMX>
+		<frFR>Confère un cristal de mana vide. Si C’Thun était dans votre deck en début de partie, choisissez l’une de ses capacités à déclencher.</frFR>
+		<itIT>Ottieni 1 Cristallo di Mana vuoto. Se C'thun faceva parte del tuo mazzo iniziale, scegli una delle sue abilità da attivare.</itIT>
+		<jaJP>[x]空のマナクリスタルを1つ獲得
+する。クトゥーンが対戦開始時に
+自分のデッキに入っていた場合
+それの能力を1つ選んで
+発動させる。</jaJP>
+		<koKR>빈 마나 수정을 얻습니다. 게임이 시작됐을 때 내 덱에 크툰이 있었다면, 크툰의 능력 중 하나를 선택하여 발동시킵니다.</koKR>
+		<plPL>Otrzymujesz_pusty_kryształ_many. Jeśli C'Thun był w_twojej_talii na_początku_gry, wybierz_jedną_z_jego_zdolności, aby_ją_aktywować.</plPL>
+		<ptBR>Receba um Cristal_de_Mana vazio. Se C'Thun começou no seu deck, escolha uma das habilidades dele para ativar.</ptBR>
+		<ruRU>[x]Вы получаете пустой кристалл
+маны. Если К'Тун был в вашей
+колоде в начале матча, применяет
+одну из его  способностей
+по вашему выбору.</ruRU>
+		<thTH>ได้รับคริสตัลมานาเปล่า[b]หนึ่งอัน_ถ้าคาธูนอยู่ใน[b]เด็คคุณแต่แรก_เลือกใช้ความ[b]สามารถหนึ่งอย่างของมัน</thTH>
+		<zhCN>获得一个空的法力水晶。如果你的套牌中有克苏恩，选择并触发一项它的技能。</zhCN>
+		<zhTW>獲得一顆空的法力水晶。如果克蘇恩在你的起始牌堆中，則選擇他的一個技能觸發</zhTW>
+	</Tag>
+	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
+		<deDE>Um Euch die Macht des Arkanen Siegels zu zeigen, HABE ICH DIESES GRAB IN ZWEI HÄLFTEN GESCHNITTEN!</deDE>
+		<enUS>To show you the power of Arcane Seal. I SAWED THIS TOMB IN HALF!</enUS>
+		<esES>Para mostrarte el poder de este Sello Arcano, HE SERRADO ESTA TUMBA POR LA MITAD.</esES>
+		<esMX>Para que veas el poder del Sello arcano... ¡CORTÉ ESTA TUMBA POR LA MITAD!</esMX>
+		<frFR>Pour vous montrer la puissance du sceau arcanique, J’AI SCIÉ CETTE TOMBE EN DEUX !</frFR>
+		<itIT>Per mostrarti il potere del Sigillo Arcano, HO TAGLIATO LA TOMBA IN DUE!</itIT>
+		<jaJP>「魔力の封印」の力を見せるため、この墓を真っ二つにしてやったぞ！</jaJP>
+		<koKR>내가 비전 문장의 힘을 보여 주려고 이 무덤을 반으로 갈랐다!</koKR>
+		<plPL>Co Tajemna pieczęć sklei, żadna siła nie rozklei.</plPL>
+		<ptBR>Para lhe mostrar o poder do Selo Arcano, SERREI ESTA TUMBA AO MEIO!</ptBR>
+		<ruRU>Чтобы продемонстрировать силу «Чародейской печати»... МЫ РАСПИЛИЛИ ГРОБНИЦУ ПОПОЛАМ!</ruRU>
+		<thTH>เพื่อแสดงให้เจ้าเห็นพลังของผนึกมนตรา ข้าเลื่อยสุสานนี้เป็นสองท่อน!</thTH>
+		<zhCN>为了向你展示奥术封印的威力，我把这块墓碑锯成了两截！</zhCN>
+		<zhTW>為了讓你見識秘法印記的力量，我把這座墳墓分成兩半！</zhTW>
+	</Tag>
+	<Tag enumID="364" name="HOW_TO_EARN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」カードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub 1_tydzień po_jego zakończeniu przy_otwarciu pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; หลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;卡牌包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus goldenen Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a golden &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre dorado de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas dorado de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes dorées du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta Dorata di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」ゴールデンカードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 황금 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub przy_otwarciu złotego pakietu_kart &lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;, gdy od_końca wydarzenia upłynie tydzień.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards dourado de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из золотого комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; สีทองหลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;金色包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》黃金卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Mooncolony</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="4"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1941"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="2"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="4"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag enumID="676" name="DONT_PICK_FROM_SUBSETS" type="Int" value="1"/>
+	<Tag enumID="1544" name="1" type="Int" value="1"/>
+	<Tag enumID="1635" name="SPELL_SCHOOL" type="Int" value="1"/>
+	<Tag enumID="4911" name="OLD_GOD_CTHUN_TOOLTIP" type="Int" value="1"/>
+</Entity>
+<Entity CardID="BE_EVENT_107" ID="132533" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Überrest des Imperiums</deDE>
+		<enUS>Remnant of the Empire</enUS>
+		<esES>Vestigio del Imperio</esES>
+		<esMX>Remanente del Imperio</esMX>
+		<frFR>Vestige de l’Empire</frFR>
+		<itIT>Resti dell'Impero</itIT>
+		<jaJP>帝国の面影</jaJP>
+		<koKR>제국의 잔재</koKR>
+		<plPL>Relikt Imperium</plPL>
+		<ptBR>Resquício do Império</ptBR>
+		<ruRU>Отголосок Империи</ruRU>
+		<thTH>เศษซากแห่งจักรวรรดิ</thTH>
+		<zhCN>帝国余孽</zhCN>
+		<zhTW>帝國遺民</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Kampfschrei:&lt;/b&gt;
+Wählt für 3_Rüstung eine Fähigkeit von C’Thun aus,
+die ausgelöst wird.</deDE>
+		<enUS>&lt;b&gt;Battlecry:&lt;/b&gt; Spend 3 Armor to choose a C'Thun ability to trigger.</enUS>
+		<esES>&lt;b&gt;Grito de batalla:&lt;/b&gt;
+Gasta 3 p. de armadura para elegir una habilidad de C'Thun y activarla.</esES>
+		<esMX>&lt;b&gt;Grito de batalla:&lt;/b&gt; gasta 3 de Armadura para elegir una habilidad de C'Thun y activarla.</esMX>
+		<frFR>&lt;b&gt;Cri de guerre_:&lt;/b&gt; dépensez 3_points d’armure pour choisir une capacité de_C’Thun à_déclencher.</frFR>
+		<itIT>&lt;b&gt;Grido di Battaglia:&lt;/b&gt; consuma 3 Armatura per scegliere un'abilità di C'thun da attivare.</itIT>
+		<jaJP>[x]&lt;b&gt;雄叫び:&lt;/b&gt;
+装甲を3消費して
+クトゥーンの能力を1つ
+選んで発動する。</jaJP>
+		<koKR>&lt;b&gt;전투의 함성&lt;/b&gt;:
+방어도를 3 소모하여
+크툰 능력을 선택해 발동시킵니다.</koKR>
+		<plPL>&lt;b&gt;Okrzyk bojowy:&lt;/b&gt; Wydaj_3_pkt._pancerza, aby_wybrać zdolność_C’Thuna i_ją_aktywować.</plPL>
+		<ptBR>&lt;b&gt;Grito de Guerra:&lt;/b&gt; Gaste 3 de Armadura e escolha uma habilidade de C'Thun para ativar.</ptBR>
+		<ruRU>&lt;b&gt;Боевой клич:&lt;/b&gt; вы расходуете 3 ед. брони и применяете способность К'Туна по вашему выбору.</ruRU>
+		<thTH>&lt;b&gt;คำรามสู้ศึก:&lt;/b&gt;_ใช้เกราะ_3_แต้ม[b]เพื่อเลือกใช้ความสามารถ[b]คาธูนหนึ่งอย่าง</thTH>
+		<zhCN>&lt;b&gt;战吼：&lt;/b&gt;消耗3点护甲值，选择并触发一项克苏恩的技能。</zhCN>
+		<zhTW>&lt;b&gt;戰吼：&lt;/b&gt;消耗3點護甲值，選擇一個克蘇恩能力觸發</zhTW>
+	</Tag>
+	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
+		<deDE>Um ehrlich zu sein, ein akzeptables Opfer für die Macht eines Alten Gottes.</deDE>
+		<enUS>Honestly, not too bad of a sacrifice to make for the power of an Old God.</enUS>
+		<esES>La verdad es que no es un mal sacrificio a cambio del poder de un Dios Antiguo.</esES>
+		<esMX>La verdad, tampoco es un gran sacrificio que hacer por el poder de un dios antiguo.</esMX>
+		<frFR>Honnêtement, ce n’est pas un si mauvais sacrifice à faire pour obtenir le pouvoir d’un Dieu très ancien.</frFR>
+		<itIT>Onestamente, un buon sacrificio da fare in cambio del potere di un Dio Antico.</itIT>
+		<jaJP>犠牲は払うことになるが、旧神の力のためなら正直そう悪くない話だ。</jaJP>
+		<koKR>솔직히 고대 신의 힘을 얻는다 생각하면 못 할 희생은 아니죠.</koKR>
+		<plPL>Szczerze mówiąc, to_niewielka cena za moc Przedwiecznego_Boga.</plPL>
+		<ptBR>Sinceramente, nem é um sacrifício tão grande assim pelo poder de um Deus Antigo.</ptBR>
+		<ruRU>Честно говоря, это не такая уж и большая жертва за силу Древнего бога.</ruRU>
+		<thTH>ว่ากันตามตรงก็ถือเป็นเครื่องสังเวยเพื่อ[b]รับพลังของเทพโบราณที่ไม่เลว</thTH>
+		<zhCN>说真的，为了上古之神的力量，这点牺牲算不了什么。</zhCN>
+		<zhTW>老實說，為了得到古神的力量，這點犧牲不算什麼。</zhTW>
+	</Tag>
+	<Tag enumID="364" name="HOW_TO_EARN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」カードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub 1_tydzień po_jego zakończeniu przy_otwarciu pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; หลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;卡牌包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus goldenen Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a golden &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre dorado de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas dorado de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes dorées du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta Dorata di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」ゴールデンカードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 황금 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub przy_otwarciu złotego pakietu_kart &lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;, gdy od_końca wydarzenia upłynie tydzień.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards dourado de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из золотого комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; สีทองหลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;金色包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》黃金卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Gabor Szikszai</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="3"/>
+	<Tag enumID="47" name="ATK" type="Int" value="3"/>
+	<Tag enumID="48" name="COST" type="Int" value="3"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1941"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="10"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="4"/>
+	<Tag enumID="218" name="BATTLECRY" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag enumID="4911" name="OLD_GOD_CTHUN_TOOLTIP" type="Int" value="1"/>
+</Entity>
+<Entity CardID="BE_EVENT_108" ID="132536" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Das Flüstern der Alten Götter</deDE>
+		<enUS>Whispers of the Old Gods</enUS>
+		<esES>Susurros de los Dioses Antiguos</esES>
+		<esMX>Susurros de los Dioses Antiguos</esMX>
+		<frFR>Murmures des Dieux très anciens</frFR>
+		<itIT>Sussurri degli Dei Antichi</itIT>
+		<jaJP>旧神のささやき</jaJP>
+		<koKR>고대 신의 속삭임</koKR>
+		<plPL>Szepty Przedwiecznych Bogów</plPL>
+		<ptBR>Sussurros dos Deuses_Antigos</ptBR>
+		<ruRU>Шепот Древних богов</ruRU>
+		<thTH>เสียงกระซิบของเทพโบราณ</thTH>
+		<zhCN>上古之神的低语</zhCN>
+		<zhTW>古神碎碎念</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>Eure &lt;b&gt;Alten Götter&lt;/b&gt; kosten in diesem Spiel (2) weniger. Zieht 2_Karten.</deDE>
+		<enUS>Your &lt;b&gt;Old Gods&lt;/b&gt; cost (2) less this game. Draw 2 cards.</enUS>
+		<esES>Tus &lt;b&gt;Dioses Antiguos&lt;/b&gt; cuestan (2) menos esta partida. Roba 2 cartas.</esES>
+		<esMX>Tus &lt;b&gt;Dioses antiguos&lt;/b&gt; cuestan (2) menos en esta partida. Roba 2 cartas.</esMX>
+		<frFR>Vos &lt;b&gt;Dieux très anciens&lt;/b&gt; coûtent (2)_|4(cristal,cristaux) de moins pendant cette partie. Vous piochez 2_cartes.</frFR>
+		<itIT>I tuoi &lt;b&gt;Dei Antichi&lt;/b&gt; costano (2) in meno in questa partita. Pesca 2 carte.</itIT>
+		<jaJP>[x]この対戦中、自分の&lt;b&gt;旧神&lt;/b&gt;の
+コストが（2）減る。
+カードを2枚引く。</jaJP>
+		<koKR>이번 게임 동안
+내 &lt;b&gt;고대 신들&lt;/b&gt;의 비용이 (2) 감소합니다. 카드를 2장 뽑습니다.</koKR>
+		<plPL>Twoi_&lt;b&gt;Przedwieczni_Bogowie&lt;/b&gt; kosztują_(2)_mniej_w_tej_grze. Dobierz_2_karty.</plPL>
+		<ptBR>Seus &lt;b&gt;Deuses Antigos&lt;/b&gt; custam (2) a menos nesta partida. Compre 2 cards.</ptBR>
+		<ruRU>[x]Ваши &lt;b&gt;Древние боги&lt;/b&gt;
+стоят на (2) меньше
+до конца матча.
+Вы берете 2 карты.</ruRU>
+		<thTH>&lt;b&gt;เทพโบราณ&lt;/b&gt;_ของคุณ[b]มีค่าร่ายลดลง_(2) ในเกมนี้_จั่วการ์ด_2_ใบ</thTH>
+		<zhCN>在本局对战中，你的&lt;b&gt;古神&lt;/b&gt;的法力值消耗减少（2）点。抽两张牌。</zhCN>
+		<zhTW>在本賽局中你的&lt;b&gt;古神&lt;/b&gt;消耗減少(2)。抽2張牌</zhTW>
+	</Tag>
+	<Tag enumID="351" name="FLAVORTEXT" type="LocString">
+		<deDE>Sag das noch einmal_...</deDE>
+		<enUS>Say that again…</enUS>
+		<esES>Repite eso.</esES>
+		<esMX>¿Cómo dices...?</esMX>
+		<frFR>Répétez ça…</frFR>
+		<itIT>Dillo di nuovo...</itIT>
+		<jaJP>聞き取りづらいな…</jaJP>
+		<koKR>잘 못 들었습니다.</koKR>
+		<plPL>Powtórz to…</plPL>
+		<ptBR>Repete aí.</ptBR>
+		<ruRU>Что-что? Повтори-ка...</ruRU>
+		<thTH>&quot;ข้าเคยได้ยินชื่อการ์ดนี้มาก่อน!&quot;</thTH>
+		<zhCN>又来……</zhCN>
+		<zhTW>你再說一次…</zhTW>
+	</Tag>
+	<Tag enumID="364" name="HOW_TO_EARN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」カードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub 1_tydzień po_jego zakończeniu przy_otwarciu pakietu_kart z_&lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; หลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;卡牌包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
+		<deDE>Kann bei einem Event oder 1 Woche nach dessen Ende aus goldenen Kartenpackungen von &lt;i&gt;Herrschaft des Schwarzen Imperiums&lt;/i&gt; erhalten werden.</deDE>
+		<enUS>Earnable from an event or 1 week after it concludes by opening a golden &lt;i&gt;Reign of the Black Empire&lt;/i&gt; card pack.</enUS>
+		<esES>Se puede conseguir en un evento o 1 semana después de que termine al abrir un sobre dorado de &lt;i&gt;El Auge del Imperio Negro&lt;/i&gt;.</esES>
+		<esMX>Se puede obtener en un evento o 1 semana después de que termina al abrir un paquete de cartas dorado de &lt;i&gt;La era del Imperio Negro&lt;/i&gt;.</esMX>
+		<frFR>S’obtient lors d’un évènement ou une semaine après la fin de celui-ci en ouvrant un paquet de cartes dorées du &lt;i&gt;Règne de l’Empire noir&lt;/i&gt;.</frFR>
+		<itIT>Ottenibile da un evento oppure una settimana dopo che si è concluso aprendo una busta Dorata di carte di &lt;i&gt;Ritorno all'Impero Nero&lt;/i&gt;.</itIT>
+		<jaJP>イベントを通してか、イベント終了の1週間後に「&lt;i&gt;黒の帝国の君臨&lt;/i&gt;」ゴールデンカードパックを開封することで獲得可能になる。</jaJP>
+		<koKR>이벤트로부터 획득하거나, 이벤트 종료 1주일 후 황금 &lt;i&gt;검은 제국의 지배&lt;/i&gt; 카드 팩을 개봉한 후 획득 가능</koKR>
+		<plPL>Do zdobycia w_wydarzeniu lub przy_otwarciu złotego pakietu_kart &lt;i&gt;Rządów Czarnego Imperium&lt;/i&gt;, gdy od_końca wydarzenia upłynie tydzień.</plPL>
+		<ptBR>Possível de obter em um evento ou 1 semana após o término dele ao abrir um pacote de cards dourado de &lt;i&gt;Reinado dos Deuses Antigos&lt;/i&gt;.</ptBR>
+		<ruRU>Можно получить во время события или через 1 неделю после его окончания из золотого комплекта карт &lt;i&gt;«Власти Темной Империи»&lt;/i&gt;.</ruRU>
+		<thTH>ปลดล็อคได้จากกิจกรรม หรือจากการเปิดซองการ์ด &lt;i&gt;Reign of the Black Empire&lt;/i&gt; สีทองหลังจากกิจกรรมสิ้นสุดไปแล้ว 1 สัปดาห์</thTH>
+		<zhCN>可通过活动获得，或者在活动结束一周后打开&lt;i&gt;黑暗帝国的统治&lt;/i&gt;金色包获得。</zhCN>
+		<zhTW>可透過活動取得，或在該活動結束1週後透過開啟&lt;i&gt;&lt;/i&gt;《黑暗帝國霸業》黃金卡牌包取得。</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Leroy Steinmann</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="4"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1941"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="7"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="4"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag enumID="1635" name="SPELL_SCHOOL" type="Int" value="6"/>
+	<ReferencedTag enumID="4993" name="1" type="Int" value="1"/>
+</Entity>
+<Entity CardID="BE_EVENT_108e" ID="134972" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Treuer Diener</deDE>
+		<enUS>Loyal Servant</enUS>
+		<esES>Sirviente leal</esES>
+		<esMX>Sirviente leal</esMX>
+		<frFR>Véritable fidèle</frFR>
+		<itIT>Servitore Leale</itIT>
+		<jaJP>忠実な下僕</jaJP>
+		<koKR>충직한 종</koKR>
+		<plPL>Wierna służba</plPL>
+		<ptBR>Serviçal Leal</ptBR>
+		<ruRU>Верный слуга</ruRU>
+		<thTH>สาวกผู้ภักดี</thTH>
+		<zhCN>忠仆</zhCN>
+		<zhTW>忠僕</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>Kosten verringert.</deDE>
+		<enUS>Cost Reduced.</enUS>
+		<esES>Coste reducido.</esES>
+		<esMX>Costo reducido.</esMX>
+		<frFR>Coût réduit.</frFR>
+		<itIT>Costo ridotto.</itIT>
+		<jaJP>コスト減少。</jaJP>
+		<koKR>비용 감소</koKR>
+		<plPL>Zmniejszony koszt.</plPL>
+		<ptBR>Custo reduzido.</ptBR>
+		<ruRU>Стоимость уменьшена.</ruRU>
+		<thTH>ค่าร่ายลดลง</thTH>
+		<zhCN>法力值消耗减少。</zhCN>
+		<zhTW>消耗降低</zhTW>
+	</Tag>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="7"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="6"/>
 </Entity>
 <Entity CardID="BG31_BOB" ID="117723" version="2">
@@ -67722,7 +68384,7 @@ Ne ottieni 2 copie.</itIT>
 	<Tag enumID="1440" name="TECH_LEVEL" type="Int" value="1"/>
 	<Tag enumID="1593" name="BACON_SUBSET_DEMON" type="Int" value="1"/>
 	<Tag enumID="1965" name="IMP" type="Int" value="1"/>
-	<Tag enumID="4607" name="1" type="Int" value="1"/>
+	<Tag enumID="4607" name="BACON_MISSION" type="Int" value="1"/>
 	<ReferencedTag enumID="1518" name="DORMANT" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BG_BT_258_G" ID="129677" version="2">
@@ -67793,7 +68455,7 @@ Ne ottieni 2 copie.</itIT>
 	<Tag enumID="1471" name="BACON_TRIPLED_BASE_MINION_ID" type="Int" value="129674"/>
 	<Tag enumID="1965" name="IMP" type="Int" value="1"/>
 	<Tag enumID="2944" name="1" type="Int" value="1"/>
-	<Tag enumID="4607" name="1" type="Int" value="1"/>
+	<Tag enumID="4607" name="BACON_MISSION" type="Int" value="1"/>
 	<ReferencedTag enumID="1518" name="DORMANT" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BG_BT_258e" ID="129697" version="2">
@@ -80063,7 +80725,7 @@ of their deity, Agamaggan.&lt;/i&gt;</enUS>
 緋色の石を、彼らの神
 アッガマガーンの血が結晶化
 したものだと信じている。&lt;/i&gt;</jaJP>
-		<koKR>&lt;i&gt;뾰족털 가시멧돼지들은 자신들에게 힘을 주는 핏빗 돌이 그들의 신 아감마간의 피의 결정이라 믿습니다.&lt;/i&gt;</koKR>
+		<koKR>&lt;i&gt;뾰족털 가시멧돼지들은 자신들에게 힘을 주는 핏빗 돌이 그들의 현신 아감마간의 피의 결정이라 믿습니다.&lt;/i&gt;</koKR>
 		<plPL>&lt;i&gt;Śierściogrzbiety wierzą, że stanowiące źródło ich mocy szkarłatne kamienie to skrystalizowana krew boga Agamaggana.&lt;/i&gt;</plPL>
 		<ptBR>&lt;i&gt;Os javatuscos Costagulha acreditam que as pedras escarlate que lhes dão poder são o sangue cristalizado da deidade que adoram: Agamaggan.&lt;/i&gt;</ptBR>
 		<ruRU>&lt;i&gt;Дыбогривы верят, что дающие им силу алые самоцветы являются кристаллами крови
@@ -112915,7 +113577,7 @@ ____自分の手札に戻す。</jaJP>
 	<Tag enumID="203" name="RARITY" type="Int" value="3"/>
 	<Tag enumID="217" name="DEATHRATTLE" type="Int" value="1"/>
 	<Tag enumID="542" name="1" type="Int" value="1"/>
-	<Tag enumID="2105" name="1" type="Int" value="1"/>
+	<Tag enumID="2105" name="BANNED_IN_WILD" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BOT_558e" ID="49546" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -151146,6 +151808,7 @@ ___耐久度を1失う。</jaJP>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="7"/>
 	<Tag enumID="203" name="RARITY" type="Int" value="5"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 </Entity>
 <Entity CardID="BT_801" ID="58183" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -165024,16 +165687,17 @@ Ele custa Vida neste turno.
 		<zhTW>實驗性活化</zhTW>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
-		<deDE>&lt;b&gt;Kündigt&lt;/b&gt; {0} an.
-Fügt allen feindlichen Dienern $4 Schaden zu.</deDE>
+		<deDE>&lt;b&gt;Kündigt&lt;/b&gt; {0} an. Fügt allen feindlichen Dienern $4_Schaden zu.</deDE>
 		<enUS>&lt;b&gt;Herald&lt;/b&gt; {0}.
 Deal $4 damage to all enemy minions.</enUS>
-		<esES>&lt;b&gt;Proclama&lt;/b&gt; a {0}. Inflige $4 p. de_daño a todos los esbirros_enemigos.</esES>
+		<esES>&lt;b&gt;Proclama&lt;/b&gt; a {0}.
+Inflige $4 p. de daño a todos los_esbirros_enemigos.</esES>
 		<esMX>&lt;b&gt;Proclama&lt;/b&gt; a {0}.
 Inflige $4 de daño a todos los esbirros enemigos.</esMX>
 		<frFR>&lt;b&gt;Convoque&lt;/b&gt; {0}. Inflige $4_|4(point,points) de dégâts à chaque serviteur adverse.</frFR>
-		<itIT>&lt;b&gt;Proclama&lt;/b&gt; {0}. Infligge $4 danni ai servitori nemici.</itIT>
-		<jaJP>[x]&lt;b&gt;伝令&lt;/b&gt;（{0}）。
+		<itIT>&lt;b&gt;Proclama&lt;/b&gt; {0}.
+Infligge $4 danni ai servitori nemici.</itIT>
+		<jaJP>[x]{0}を&lt;b&gt;伝令&lt;/b&gt;。
 敵のミニオン全てに
 $4ダメージを与える。</jaJP>
 		<koKR>{0}|1(을,를) &lt;b&gt;예고&lt;/b&gt;합니다. 모든 적 하수인에게 피해를 $4 줍니다.</koKR>
@@ -167325,7 +167989,7 @@ Seus efeitos de cura restauram 2 a mais de Vida nesta partida.</ptBR>
 		<zhTW>黑血</zhTW>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
-		<deDE>&lt;b&gt;Kolossal +3.&lt;/b&gt; Nachdem Ihr bei einem Charakter [x]__Leben wiederhergestellt habt:&amp; Greift einen zufälligen feindlichen Diener an.</deDE>
+		<deDE>&lt;b&gt;Kolossal +3.&lt;/b&gt; Nachdem Ihr bei einem Charakter __Leben wiederhergestellt habt:&amp; Greift einen zufälligen feindlichen Diener an.</deDE>
 		<enUS>[x]&lt;b&gt;Colossal +3. &lt;/b&gt;
 After you restore Health
 to a character,&amp; attack a
@@ -179256,6 +179920,7 @@ este turno.</esES>
 &lt;i&gt;参与特殊活动以获得该奖励。&lt;/i&gt;</zhCN>
 		<zhTW>到後期總是更有價值。&lt;i&gt;透過參加特殊活動取得。&lt;/i&gt;</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Vlad Botos</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1980"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -202869,6 +203534,7 @@ ___耐久度を1失う。</jaJP>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag enumID="858" name="57721" type="Int" value="57721"/>
 	<Tag enumID="1413" name="DECK_RULE_COUNT_AS_COPY_OF_CARD_ID" type="Int" value="57721"/>
+	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 </Entity>
 <Entity CardID="CORE_BT_801" ID="69740" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -202955,20 +203621,20 @@ freigeschaltet.</deDE>
 		<zhTW>與惡魔獵人職業一同解鎖。</zhTW>
 	</Tag>
 	<Tag enumID="365" name="HOW_TO_EARN_GOLDEN" type="LocString">
-		<deDE>Kann durch Herstellen erlangt werden.</deDE>
-		<enUS>Obtained by crafting.</enUS>
-		<esES>Se obtiene creándola.</esES>
-		<esMX>Se obtiene mediante creación.</esMX>
-		<frFR>Obtenue en la créant.</frFR>
-		<itIT>Si ottiene tramite la creazione.</itIT>
-		<jaJP>作成することで入手。</jaJP>
-		<koKR>제작하여 획득</koKR>
-		<plPL>Do wytworzenia.</plPL>
-		<ptBR>Obtido por criação.</ptBR>
-		<ruRU>Можно создать.</ruRU>
-		<thTH>ได้รับจากการสร้างการ์ด</thTH>
-		<zhCN>通过制作获得。</zhCN>
-		<zhTW>可透過合成獲得</zhTW>
+		<deDE>Wird freigeschaltet, nachdem Ihr 250_Spiele als Dämonenjäger gewonnen habt.</deDE>
+		<enUS>Unlocked after winning 250 games as Demon Hunter.</enUS>
+		<esES>Se desbloquea tras ganar 250 partidas como cazador de demonios.</esES>
+		<esMX>Se desbloquea al ganar 250 partidas como Cazador de demonios.</esMX>
+		<frFR>Débloquée après avoir gagné 250 matchs avec un chasseur de démons.</frFR>
+		<itIT>Sbloccata dopo aver vinto 250 partite con il Cacciatore di Demoni.</itIT>
+		<jaJP>デーモンハンターで250勝すると入手。</jaJP>
+		<koKR>악마사냥꾼으로 250승 후 잠금 해제</koKR>
+		<plPL>Odblokowane za wygranie 250 partii łowcą demonów.</plPL>
+		<ptBR>Desbloqueado após vencer 250 partidas como Caçador de_Demônios.</ptBR>
+		<ruRU>Открывается после 250 побед за охотника на демонов.</ruRU>
+		<thTH>ปลดล็อคหลังจากชนะ 250 เกมด้วยดีมอนฮันเตอร์</thTH>
+		<zhCN>使用恶魔猎手赢得250场对战后解锁。</zhCN>
+		<zhTW>以惡魔獵人贏得250場賽局後解鎖。</zhTW>
 	</Tag>
 	<Tag enumID="342" name="ARTISTNAME" type="String">Arthur Gimaldinov</Tag>
 	<Tag enumID="48" name="COST" type="Int" value="3"/>
@@ -216734,6 +217400,7 @@ więcej &lt;b&gt;Trupów&lt;/b&gt;.
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag enumID="362" name="AURA" type="Int" value="1"/>
 	<Tag enumID="2198" name="COST_UNHOLY" type="Int" value="2"/>
+	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 	<Tag enumID="4533" name="CRAFTABLE_OUTPUT_POWER" type="Int" value="1"/>
 	<ReferencedTag enumID="2559" name="CORPSE" type="Int" value="1"/>
 </Entity>
@@ -457916,6 +458583,43 @@ invoca un Explorador múrloc 1/1.</esMX>
 	<Tag enumID="1429" name="BACON_TRIPLE_UPGRADE_MINION_ID" type="Int" value="57339"/>
 	<Tag enumID="1440" name="TECH_LEVEL" type="Int" value="1"/>
 </Entity>
+<Entity CardID="EX1_506e" ID="136572" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Nozdormu-Zeit</deDE>
+		<enUS>Nozdormu Time</enUS>
+		<esES>Tiempo de Nozdormu</esES>
+		<esMX>Tiempo de Nozdormu</esMX>
+		<frFR>Temps de Nozdormu</frFR>
+		<itIT>Tempo di Nozdormu</itIT>
+		<jaJP>ノズドルム時間</jaJP>
+		<koKR>노즈도르무 시간</koKR>
+		<plPL>Czas Nozdormu</plPL>
+		<ptBR>Tempo de Nozdormu</ptBR>
+		<ruRU>Время Ноздорму</ruRU>
+		<thTH>เวลาของนอซดอร์มู</thTH>
+		<zhCN>诺兹多姆时间</zhCN>
+		<zhTW>諾茲多姆時光</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>Züge dauern 15 Sekunden.</deDE>
+		<enUS>Turns are 15 seconds long.</enUS>
+		<esES>Los turnos duran 15 segundos.</esES>
+		<esMX>Los turnos duran 15 segundos.</esMX>
+		<frFR>Les tours durent 15_secondes.</frFR>
+		<itIT>I turni durano 15 secondi.</itIT>
+		<jaJP>ターンの持ち時間は15秒。</jaJP>
+		<koKR>턴 제한 시간 15초</koKR>
+		<plPL>Tury trwają 15 sekund.</plPL>
+		<ptBR>Os turnos duram 15 segundos.</ptBR>
+		<ruRU>Ходы длятся по 15 секунд.</ruRU>
+		<thTH>แต่ละเทิร์นมีเวลา 15_วินาที</thTH>
+		<zhCN>每个回合只有15秒。</zhCN>
+		<zhTW>回合時間為15秒</zhTW>
+	</Tag>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="1637"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="6"/>
+</Entity>
 <Entity CardID="EX1_507" ID="1063" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Murlocanführer</deDE>
@@ -545694,6 +546398,37 @@ Evoque um Totem à_sua_escolha.</ptBR>
 	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="64"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="2"/>
 </Entity>
+<Entity CardID="HERO_02cg" ID="133233" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Gottschlächter Thorim</deDE>
+		<enUS>Godslayer Thorim</enUS>
+		<esES>Thorim destripadioses</esES>
+		<esMX>Thorim Destripadioses</esMX>
+		<frFR>Thorim, le tueur de Dieux</frFR>
+		<itIT>Thorim Sterminatore di Dei</itIT>
+		<jaJP>神殺しトーリム</jaJP>
+		<koKR>신 학살자 토림</koKR>
+		<plPL>Thorim Bogobójca</plPL>
+		<ptBR>Thorim Mata-deuses</ptBR>
+		<ruRU>Торим Убийца Богов</ruRU>
+		<thTH>ธอริมผู้สังหารเทพ</thTH>
+		<zhCN>古神克星托里姆</zhCN>
+		<zhTW>屠神者索林姆</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Luke Mancini</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="8"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_02fbp" enumID="380" name="HERO_POWER" type="Card" value="66933"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="186"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="2"/>
+</Entity>
 <Entity CardID="HERO_02ck" ID="134867" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Kugelkanonade Al’Akir</deDE>
@@ -545723,6 +546458,37 @@ Evoque um Totem à_sua_escolha.</ptBR>
 	<Tag cardID="HERO_02buhp" enumID="380" name="HERO_POWER" type="Card" value="127939"/>
 	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
 	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="192"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="2"/>
+</Entity>
+<Entity CardID="HERO_02cz" ID="136337" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Ski-Ragnaros</deDE>
+		<enUS>Ski Ragnaros</enUS>
+		<esES>Ragnaros esquiador</esES>
+		<esMX>Ragnaros esquiador</esMX>
+		<frFR>Ragnaros le skieur</frFR>
+		<itIT>Ragnaros Sciatore</itIT>
+		<jaJP>スキー・ラグナロス</jaJP>
+		<koKR>스키 라그나로스</koKR>
+		<plPL>Ragnaros Szusownik</plPL>
+		<ptBR>Ragnaros Esquiador</ptBR>
+		<ruRU>Лыжник Рагнарос</ruRU>
+		<thTH>แร็กนารอสสายสกี</thTH>
+		<zhCN>滑雪的拉格纳罗斯</zhCN>
+		<zhTW>滑雪拉格納羅斯</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">I. Fomin &amp; R. Kamen</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="8"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="5"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_02fbp" enumID="380" name="HERO_POWER" type="Card" value="66933"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="7"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="2"/>
 </Entity>
 <Entity CardID="HERO_02d" ID="57753" version="2">
@@ -550003,6 +550769,146 @@ Equipe uma Arma_2/2.</ptBR>
 	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
 	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="61"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="3"/>
+</Entity>
+<Entity CardID="HERO_03ch" ID="133332" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Lilian Voss</deDE>
+		<enUS>Lilian Voss</enUS>
+		<esES>Lilian Voss</esES>
+		<esMX>Lilian Voss</esMX>
+		<frFR>Lilian Voss</frFR>
+		<itIT>Lilian Voss</itIT>
+		<jaJP>リリアン・ヴォス</jaJP>
+		<koKR>릴리안 보스</koKR>
+		<plPL>Lilian Voss</plPL>
+		<ptBR>Lilian Voss</ptBR>
+		<ruRU>Лилиан Восс</ruRU>
+		<thTH>ลิเลียน วอส</thTH>
+		<zhCN>莉莉安·沃斯</zhCN>
+		<zhTW>莉莉安‧佛斯</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Thunder Fire Studio</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="7"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_03chhp" enumID="380" name="HERO_POWER" type="Card" value="133333"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="577"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="3"/>
+</Entity>
+<Entity CardID="HERO_03chhp" ID="133333" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Dolchbeherrschung</deDE>
+		<enUS>Dagger Mastery</enUS>
+		<esES>Maestría en dagas</esES>
+		<esMX>Maestría en dagas</esMX>
+		<frFR>Maîtrise des dagues</frFR>
+		<itIT>Maestria nei Pugnali</itIT>
+		<jaJP>ダガーの達人</jaJP>
+		<koKR>단검의 대가</koKR>
+		<plPL>Zabójcze sztylety</plPL>
+		<ptBR>Maestria em Adagas</ptBR>
+		<ruRU>Мастер клинков</ruRU>
+		<thTH>ความชำนาญมีด</thTH>
+		<zhCN>匕首精通</zhCN>
+		<zhTW>匕首專精</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
+Legt einen Dolch (1/2) an.</deDE>
+		<enUS>&lt;b&gt;Hero Power&lt;/b&gt;
+Equip a 1/2 Dagger.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Te equipas con una daga 1/2.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Equipa una Daga 1/2.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;Vous équipe d’une dague_1/2.</frFR>
+		<itIT>&lt;b&gt;Potere Eroe&lt;/b&gt; Equipaggia un Pugnale 1/2.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+1/2のダガーを
+装備する。</jaJP>
+		<koKR>&lt;b&gt;영웅 능력&lt;/b&gt;
+1/2 단검을 장착합니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
+Wyposaż bohatera w_sztylet_1/2.</plPL>
+		<ptBR>[x]&lt;b&gt;Poder Heroico&lt;/b&gt;
+Equipe uma Adaga 1/2.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
+[x]Снаряжает кинжалом 1/2.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt;
+สวมใส่มีด 1/2</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+装备一把1/2的
+匕首。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;
+裝備一把1/2匕首</zhTW>
+	</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="7"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="268" name="DevState" type="Int" value="2"/>
+	<Tag enumID="1086" name="UPGRADED_HERO_POWER" type="Int" value="133334"/>
+</Entity>
+<Entity CardID="HERO_03chhp2" ID="133334" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Vergiftete Dolche</deDE>
+		<enUS>Poisoned Daggers</enUS>
+		<esES>Dagas envenenadas</esES>
+		<esMX>Dagas envenenadas</esMX>
+		<frFR>Dagues empoisonnées</frFR>
+		<itIT>Eccellenza nei Pugnali</itIT>
+		<jaJP>毒仕込みのダガー</jaJP>
+		<koKR>독 묻은 단검</koKR>
+		<plPL>Zatrute sztylety</plPL>
+		<ptBR>Adagas Envenenadas</ptBR>
+		<ruRU>Отравленные кинжалы</ruRU>
+		<thTH>มีดอาบยาพิษ</thTH>
+		<zhCN>浸毒匕首</zhCN>
+		<zhTW>塗毒匕首</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
+Legt eine Waffe (2/2) an.</deDE>
+		<enUS>&lt;b&gt;Hero Power&lt;/b&gt;
+Equip a 2/2 Weapon.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Te equipas con un arma 2/2.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Equipa un arma 2/2.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;Vous équipe d’une arme_2/2.</frFR>
+		<itIT>&lt;b&gt;Potere Eroe&lt;/b&gt; Equipaggia un'Arma 2/2.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+2/2の武器を
+装備する。</jaJP>
+		<koKR>&lt;b&gt;영웅 능력&lt;/b&gt;
+2/2 무기를 장착합니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
+Wyposaż bohatera w_broń_2/2.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
+Equipe uma Arma 2/2.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
+[x]Снаряжает оружием 2/2.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt;
+สวมใส่อาวุธ 2/2</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+装备一把2/2的
+匕首。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;
+裝備一把2/2的武器</zhTW>
+	</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="7"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
 </Entity>
 <Entity CardID="HERO_03d" ID="64734" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -564309,6 +565215,162 @@ turno. +$d2 Armatura.</itIT>
 	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="188"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="6"/>
 </Entity>
+<Entity CardID="HERO_06cd" ID="133222" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Himmlischer Yogg-Saron</deDE>
+		<enUS>Celestial Yogg-Saron</enUS>
+		<esES>Yogg-Saron celestial</esES>
+		<esMX>Yogg-Saron Celestial</esMX>
+		<frFR>Yogg-Saron céleste</frFR>
+		<itIT>Yogg-Saron Celestiale</itIT>
+		<jaJP>神獣ヨグ＝サロン</jaJP>
+		<koKR>천신 요그사론</koKR>
+		<plPL>Niebiański Yogg-Saron</plPL>
+		<ptBR>Yogg-Saron Celestial</ptBR>
+		<ruRU>Небесный Йогг-Сарон</ruRU>
+		<thTH>ย็อกก์-ซารอนเทพสวรรค์</thTH>
+		<zhCN>星界尤格-萨隆</zhCN>
+		<zhTW>星穹尤格薩倫</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Mooncolony</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="2"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_06cdbp" enumID="380" name="HERO_POWER" type="Card" value="135178"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="455"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="6"/>
+	<Tag enumID="3211" name="HERO_DOESNT_MOVE_ON_ATTACK" type="Int" value="1"/>
+	<Tag enumID="3495" name="HERO_FRAME_TYPE" type="Int" value="3"/>
+	<Tag enumID="3564" name="CORNER_REPLACEMENT_TYPE" type="Int" value="21"/>
+</Entity>
+<Entity CardID="HERO_06cdbp" ID="135178" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Gestaltwandel</deDE>
+		<enUS>Shapeshift</enUS>
+		<esES>Cambio de forma</esES>
+		<esMX>Cambio de forma</esMX>
+		<frFR>Changeforme</frFR>
+		<itIT>Mutaforma</itIT>
+		<jaJP>獣化</jaJP>
+		<koKR>변신</koKR>
+		<plPL>Zmiennokształtność</plPL>
+		<ptBR>Metamorfose</ptBR>
+		<ruRU>Смена облика</ruRU>
+		<thTH>เปลี่ยนร่าง</thTH>
+		<zhCN>变形</zhCN>
+		<zhTW>變身</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
++$a1 Angriff in diesem Zug. +$d1 Rüstung.</deDE>
+		<enUS>&lt;b&gt;Hero Power&lt;/b&gt;
++$a1 Attack this turn.
++$d1 Armor.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
++$a1 p. de ataque este turno. +$d1 p. de armadura.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
++$a1 de Ataque en_este_turno.
++$d1 de Armadura.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;
++$a1_ATQ pendant ce_tour. +$d1_|4(point,points)_d’armure.</frFR>
+		<itIT>[x]&lt;b&gt;Potere Eroe&lt;/b&gt;
++$a1 Attacco per questo
+turno. +$d1 Armatura.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+このターンの間
+攻撃力+$a1。
+装甲+$d1。</jaJP>
+		<koKR>[x]&lt;b&gt;영웅 능력&lt;/b&gt;
+방어도를 +$d1 얻고
+이번 턴에 공격력을
++$a1 얻습니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
++$a1_do_ataku_w_tej_turze. +$d1_pkt._pancerza.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
++$a1 de Ataque neste turno. +$d1 de Armadura.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
++$a1 к атаке до конца хода.
+[x]+$d1 к броне.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt; พลังโจมตี_+$a1_ในเทิร์นนี้ เกราะ +$d1</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+本回合+$a1攻击力。+$d1护甲值。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;
+本回合+$a1攻擊力。+$d1護甲值</zhTW>
+	</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="2"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="1086" name="UPGRADED_HERO_POWER" type="Int" value="135181"/>
+</Entity>
+<Entity CardID="HERO_06cdbp2" ID="135181" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Terrorgestaltwandel</deDE>
+		<enUS>Dire Shapeshift</enUS>
+		<esES>Cambio de forma temible</esES>
+		<esMX>Cambio de forma temible</esMX>
+		<frFR>Changeforme sinistre</frFR>
+		<itIT>Mutaforma Furente</itIT>
+		<jaJP>猛獣化</jaJP>
+		<koKR>흉포한 변신</koKR>
+		<plPL>Dzika zmiennokształtność</plPL>
+		<ptBR>Metamorfose Atroz</ptBR>
+		<ruRU>Чудесное преображение</ruRU>
+		<thTH>เปลี่ยนร่างสัตว์ร้าย</thTH>
+		<zhCN>恐怖变形</zhCN>
+		<zhTW>恐怖變身</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
++$a2 Angriff in diesem Zug. +$d2 Rüstung.</deDE>
+		<enUS>&lt;b&gt;Hero Power&lt;/b&gt;
++$a2 Attack this turn.
++$d2 Armor.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
++$a2 p. de ataque este turno. +$d2 p. de armadura.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
++$a2 de Ataque en_este_turno.
++$d2 de Armadura.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;
++$a2_ATQ pendant ce_tour. +$d2_|4(point,points)_d’armure.</frFR>
+		<itIT>[x]&lt;b&gt;Potere Eroe&lt;/b&gt;
++$a2 Attacco per questo
+turno. +$d2 Armatura.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+このターンの間
+攻撃力+$a2。
+装甲+$d2。</jaJP>
+		<koKR>[x]&lt;b&gt;영웅 능력&lt;/b&gt;
+방어도를 +$d2 얻고
+이번 턴에 공격력을
++$a2 얻습니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
++$a2_do_ataku_w_tej_turze. +$d2_pkt._pancerza.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
++$a2 de Ataque neste turno. +$d2 de Armadura.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
++$a2 к атаке до конца хода.
+[x]+$d2 к броне.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt; พลังโจมตี_+$a2_ในเทิร์นนี้ เกราะ +$d2</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+本回合+$a2攻击力。+$d2护甲值。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;
+本回合+$a2攻擊力。+$d2護甲值</zhTW>
+	</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="2"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+</Entity>
 <Entity CardID="HERO_06d" ID="60375" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Mütterchen Haselborke</deDE>
@@ -569756,6 +570818,149 @@ Compre um card.</ptBR>
 	<Tag enumID="199" name="CLASS" type="Int" value="9"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
 </Entity>
+<Entity CardID="HERO_07ci" ID="133226" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Setesh</deDE>
+		<enUS>Setesh</enUS>
+		<esES>Setesh</esES>
+		<esMX>Setesh</esMX>
+		<frFR>Setesh</frFR>
+		<itIT>Setesh</itIT>
+		<jaJP>セテシュ</jaJP>
+		<koKR>세테쉬</koKR>
+		<plPL>Setesz</plPL>
+		<ptBR>Setesh</ptBR>
+		<ruRU>Сетеш</ruRU>
+		<thTH>เซเทช</thTH>
+		<zhCN>塞特斯</zhCN>
+		<zhTW>賽特胥</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Angelo Bortolini</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="9"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_07cihp" enumID="380" name="HERO_POWER" type="Card" value="133227"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="565"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="7"/>
+</Entity>
+<Entity CardID="HERO_07cihp" ID="133227" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Aderlass</deDE>
+		<enUS>Life Tap</enUS>
+		<esES>Transfusión de vida</esES>
+		<esMX>Transfusión de vida</esMX>
+		<frFR>Connexion</frFR>
+		<itIT>Conversione Vitale</itIT>
+		<jaJP>命を魔力に</jaJP>
+		<koKR>생명력 전환</koKR>
+		<plPL>Moc krwi</plPL>
+		<ptBR>Conversão de Vida</ptBR>
+		<ruRU>Жизнеотвод</ruRU>
+		<thTH>แลกชีวิต</thTH>
+		<zhCN>生命分流</zhCN>
+		<zhTW>生命分流</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
+Zieht eine Karte und erleidet $2_Schaden.</deDE>
+		<enUS>&lt;b&gt;Hero Power&lt;/b&gt;
+Draw a card and take $2_damage.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Roba una carta y recibe $2 p. de daño.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Roba una carta
+y recibe $2 de daño.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;
+Vous piochez une carte. Votre_héros ou héroïne subit $2_|4(point,points) de_dégâts.</frFR>
+		<itIT>&lt;b&gt;Potere Eroe&lt;/b&gt;
+Pesca una carta e subisci $2 danni.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+カードを1枚引き
+$2ダメージを
+____受ける。</jaJP>
+		<koKR>&lt;b&gt;영웅 능력&lt;/b&gt;
+피해를 $2 입는 대신 카드를 뽑습니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
+Dobierz kartę i_otrzymaj_$2_pkt._obrażeń.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
+Compre um card e receba $2_de_dano.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
+Вы берете карту и_получаете
+$2 ед. урона.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt; จั่วการ์ดหนึ่งใบและได้รับ[b]ความเสียหาย_$2_แต้ม</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+抽一张牌并受到$2点伤害。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;
+抽一張牌並受
+到$2點傷害</zhTW>
+	</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="9"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="268" name="DevState" type="Int" value="2"/>
+	<Tag enumID="1086" name="UPGRADED_HERO_POWER" type="Int" value="133228"/>
+</Entity>
+<Entity CardID="HERO_07cihp2" ID="133228" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Seelenentzug</deDE>
+		<enUS>Soul Tap</enUS>
+		<esES>Transfusión de alma</esES>
+		<esMX>Transfusión de alma</esMX>
+		<frFR>Connexion d’âme</frFR>
+		<itIT>Conversione dell'Anima</itIT>
+		<jaJP>魂を魔力に</jaJP>
+		<koKR>영혼 전환</koKR>
+		<plPL>Moc duszy</plPL>
+		<ptBR>Transfusão de Alma</ptBR>
+		<ruRU>Высасывание души</ruRU>
+		<thTH>แลกวิญญาณ</thTH>
+		<zhCN>灵魂分流</zhCN>
+		<zhTW>靈魂分流</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
+Zieht eine Karte.</deDE>
+		<enUS>&lt;b&gt;Hero Power&lt;/b&gt;
+Draw a card.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Roba una carta.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Roba una carta.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;
+Vous piochez une_carte.</frFR>
+		<itIT>&lt;b&gt;Potere Eroe&lt;/b&gt;
+Pesca una carta.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+__カードを1枚引く。</jaJP>
+		<koKR>&lt;b&gt;영웅 능력&lt;/b&gt;
+카드를 뽑습니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
+Dobierz kartę.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
+Compre um card.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
+Вы берете карту.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt; จั่วการ์ดหนึ่งใบ</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+抽一张牌。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;
+抽一張牌</zhTW>
+	</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="9"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+</Entity>
 <Entity CardID="HERO_07cl" ID="134868" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Dracheneid-Tamsin</deDE>
@@ -569929,6 +571134,37 @@ Compre um card.</ptBR>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="9"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+</Entity>
+<Entity CardID="HERO_07di" ID="136350" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Erzwächter Rafaam</deDE>
+		<enUS>Arch-Warden Rafaam</enUS>
+		<esES>Archicelador Rafaam</esES>
+		<esMX>Rafaam Archicelador</esMX>
+		<frFR>Rafaam, le gardien ultime</frFR>
+		<itIT>Rafaam Arcicustode</itIT>
+		<jaJP>大監獄長ラファーム</jaJP>
+		<koKR>대감시관 라팜</koKR>
+		<plPL>Arcynaczelnik Rafaam</plPL>
+		<ptBR>Rafaam_Arquicarcereiro</ptBR>
+		<ruRU>Верховный страж Рафаам</ruRU>
+		<thTH>สุดยอดผู้คุมราฟาม</thTH>
+		<zhCN>大典狱官拉法姆</zhCN>
+		<zhTW>大典獄官拉法姆</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Allan Arello</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="9"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_07ebp" enumID="380" name="HERO_POWER" type="Card" value="66935"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="181"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="7"/>
 </Entity>
 <Entity CardID="HERO_07e" ID="64738" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -575003,7 +576239,7 @@ Cause $2 de dano.</ptBR>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag cardID="HERO_08cshp" enumID="380" name="HERO_POWER" type="Card" value="131092"/>
 	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
-	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="489"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="29"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="8"/>
 	<Tag enumID="3211" name="HERO_DOESNT_MOVE_ON_ATTACK" type="Int" value="1"/>
 	<Tag enumID="3495" name="HERO_FRAME_TYPE" type="Int" value="2"/>
@@ -575039,7 +576275,7 @@ Cause $2 de dano.</ptBR>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag cardID="HERO_08cshp_necro" enumID="380" name="HERO_POWER" type="Card" value="133686"/>
 	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
-	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="29"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="489"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="8"/>
 	<Tag enumID="3211" name="HERO_DOESNT_MOVE_ON_ATTACK" type="Int" value="1"/>
 	<Tag enumID="3495" name="HERO_FRAME_TYPE" type="Int" value="2"/>
@@ -580479,7 +581715,7 @@ Restaure #2 de Vida.</ptBR>
 	</Tag>
 	<Tag enumID="48" name="COST" type="Int" value="2"/>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
-	<Tag enumID="199" name="CLASS" type="Int" value="8"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="6"/>
 	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
 	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
@@ -580536,7 +581772,7 @@ Restaure #4 de Vida.</ptBR>
 	</Tag>
 	<Tag enumID="48" name="COST" type="Int" value="2"/>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
-	<Tag enumID="199" name="CLASS" type="Int" value="8"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="6"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
 </Entity>
 <Entity CardID="HERO_09cehp" ID="133168" version="2">
@@ -580929,6 +582165,37 @@ Restaure #2 de Vida.</ptBR>
 	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
 	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
 	<Tag enumID="1086" name="UPGRADED_HERO_POWER" type="Int" value="103836"/>
+</Entity>
+<Entity CardID="HERO_09dp" ID="136336" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Himmlische Xyrella</deDE>
+		<enUS>Empyreal Xyrella</enUS>
+		<esES>Xyrella empírea</esES>
+		<esMX>Xyrella Empírea</esMX>
+		<frFR>Xyrella empyréenne</frFR>
+		<itIT>Xyrella Empirea</itIT>
+		<jaJP>天浄のザイレラ</jaJP>
+		<koKR>최고천의 자이렐라</koKR>
+		<plPL>Imperialna Xyrella</plPL>
+		<ptBR>Xyrella Empírea</ptBR>
+		<ruRU>Зирелла-небожительница</ruRU>
+		<thTH>เอมพีเรียลไซเรลลา</thTH>
+		<zhCN>至高天域泽瑞拉</zhCN>
+		<zhTW>星際賽瑞菈</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Mooncolony</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="6"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_09dbp" enumID="380" name="HERO_POWER" type="Card" value="66929"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="33"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="9"/>
 </Entity>
 <Entity CardID="HERO_09e" ID="67710" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -588263,6 +589530,37 @@ Evoque um Carniçal 2/1 com &lt;b&gt;Investida&lt;/b&gt;. Ele morre no final do 
 	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="50"/>
 	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="11"/>
 </Entity>
+<Entity CardID="HERO_11bo" ID="133232" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Durch Saronit verderbter Darion</deDE>
+		<enUS>Saronite Corrupted Darion</enUS>
+		<esES>Darion corrompido por la saronita</esES>
+		<esMX>Darion Corrupto de saronita</esMX>
+		<frFR>Darion, corrompu par la saronite</frFR>
+		<itIT>Darion Corrotto dalla Saronite</itIT>
+		<jaJP>サロナイトの変妖態ダリオン</jaJP>
+		<koKR>사로나이트로 타락한 다리온</koKR>
+		<plPL>Splugawiony saronitem Darion</plPL>
+		<ptBR>Dárion Corrompido de_Saronita</ptBR>
+		<ruRU>Оскверненный саронитом Дарион</ruRU>
+		<thTH>แดเรียนแปดเปื้อนซารอไนต์</thTH>
+		<zhCN>萨隆铁蚀达里安</zhCN>
+		<zhTW>薩鋼腐化達瑞安</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Kevin Sidharta</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="1"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_11gbp" enumID="380" name="HERO_POWER" type="Card" value="100116"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="87"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="11"/>
+</Entity>
 <Entity CardID="HERO_11bp" ID="78162" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
 		<deDE>Ghulansturm</deDE>
@@ -588512,6 +589810,160 @@ No final do seu turno, este lacaio morre.</ptBR>
 	<Tag enumID="330" name="ENCHANTMENT_BIRTH_VISUAL" type="Int" value="2"/>
 	<Tag enumID="331" name="ENCHANTMENT_IDLE_VISUAL" type="Int" value="2"/>
 	<Tag enumID="333" name="1" type="Int" value="1"/>
+</Entity>
+<Entity CardID="HERO_11br" ID="133263" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Schwarzklinge Weißsträhne</deDE>
+		<enUS>Ebon Blade Whitemane</enUS>
+		<esES>Melenablanca Espada de Ébano</esES>
+		<esMX>Melenablanca, Espada de Ébano</esMX>
+		<frFR>Blanchetête de la Lame d’ébène</frFR>
+		<itIT>Biancachioma della Spada d'Ebano</itIT>
+		<jaJP>エボンブレード・ホワイトメイン</jaJP>
+		<koKR>칠흑의 기사단 화이트메인</koKR>
+		<plPL>Białowłosa z Hebanowego Miecza</plPL>
+		<ptBR>Cristalba Lâmina de_Ébano</ptBR>
+		<ruRU>Черный Клинок Вайтмейн</ruRU>
+		<thTH>ไวท์เมนอีบอนเบลด</thTH>
+		<zhCN>黑锋怀特迈恩</zhCN>
+		<zhTW>黯刃懷特邁恩</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Mooncolony</Tag>
+	<Tag enumID="45" name="HEALTH" type="Int" value="30"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="1"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="3"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="251" name="AttackVisualType" type="Int" value="1"/>
+	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
+	<Tag cardID="HERO_11brhp" enumID="380" name="HERO_POWER" type="Card" value="133264"/>
+	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
+	<Tag enumID="2839" name="EMOTECHARACTER" type="Int" value="435"/>
+	<Tag enumID="2851" name="EMOTECLASS" type="Int" value="11"/>
+	<Tag enumID="3495" name="HERO_FRAME_TYPE" type="Int" value="1"/>
+</Entity>
+<Entity CardID="HERO_11brhp" ID="133264" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Ghulansturm</deDE>
+		<enUS>Ghoul Charge</enUS>
+		<esES>Carga de necrófago</esES>
+		<esMX>Carga de necrófago</esMX>
+		<frFR>Goule assaillante</frFR>
+		<itIT>Carica del Ghoul</itIT>
+		<jaJP>特攻グール</jaJP>
+		<koKR>구울 돌진</koKR>
+		<plPL>Szarża ghula</plPL>
+		<ptBR>Investida de Carniçal</ptBR>
+		<ruRU>Рывок вурдалака</ruRU>
+		<thTH>กูลบุกทะลวง</thTH>
+		<zhCN>食尸鬼冲锋</zhCN>
+		<zhTW>食屍鬼衝鋒</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
+Ruft einen Ghul (1/1) mit &lt;b&gt;Ansturm&lt;/b&gt; herbei. Er stirbt am Ende des Zuges.</deDE>
+		<enUS>[x]&lt;b&gt;Hero Power&lt;/b&gt;
+Summon a 1/1 Ghoul
+with &lt;b&gt;Charge&lt;/b&gt;. It dies at
+end of turn.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Invoca un necrófago 1/1 con &lt;b&gt;Cargar&lt;/b&gt;. Muere al final del turno.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Invoca un Necrófago 1/1 con &lt;b&gt;Carga&lt;/b&gt;. Muere al final del turno.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;
+Invoque une goule_1/1 avec &lt;b&gt;Charge&lt;/b&gt;, qui meurt à la_fin_du_tour.</frFR>
+		<itIT>&lt;b&gt;Potere Eroe&lt;/b&gt;
+Evoca un Ghoul 1/1 con &lt;b&gt;Carica&lt;/b&gt; che muore alla fine del turno.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+&lt;b&gt;突撃&lt;/b&gt;を持つ1/1の
+グールを1体召喚する。
+それはターン終了時に死ぬ。</jaJP>
+		<koKR>&lt;b&gt;영웅 능력&lt;/b&gt;
+&lt;b&gt;돌진&lt;/b&gt; 능력이 있는 1/1
+구울을 소환합니다.
+턴이 끝날 때 죽습니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
+Przyzwij Ghula_1/1 z_&lt;b&gt;Szarżą&lt;/b&gt;. Ginie_na_koniec_tury.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
+Evoque um Carniçal 1/1 com &lt;b&gt;Investida&lt;/b&gt;. Ele morre no final do turno.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
+Призывает вурдалака 1/1 с_&lt;b&gt;«Рывком»&lt;/b&gt;. В конце хода
+он погибает.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt; เรียกกูล_1/1_ที่มี_&lt;b&gt;บุกทะลวง&lt;/b&gt; มันตายเมื่อจบเทิร์น</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+召唤一个1/1并具有&lt;b&gt;冲锋&lt;/b&gt;的食尸鬼。它会在回合结束时死亡。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;/n召喚一個有&lt;b&gt;衝鋒&lt;/b&gt;的1/1食屍鬼。其在回合結束時死亡</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Studio Hive</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="17"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="1"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+	<Tag enumID="203" name="RARITY" type="Int" value="2"/>
+	<Tag enumID="1086" name="UPGRADED_HERO_POWER" type="Int" value="133265"/>
+	<ReferencedTag enumID="197" name="CHARGE" type="Int" value="1"/>
+</Entity>
+<Entity CardID="HERO_11brhp2" ID="133265" version="2">
+	<Tag enumID="185" name="CARDNAME" type="LocString">
+		<deDE>Ghulraserei</deDE>
+		<enUS>Ghoul Frenzy</enUS>
+		<esES>Furia de necrófago</esES>
+		<esMX>Frenesí de necrófago</esMX>
+		<frFR>Frénésie de goule</frFR>
+		<itIT>Frenesia dei Ghoul</itIT>
+		<jaJP>グール激情</jaJP>
+		<koKR>구울의 광기</koKR>
+		<plPL>Obłęd ghula</plPL>
+		<ptBR>Frenesi de Carniçal</ptBR>
+		<ruRU>Ярость вурдалака</ruRU>
+		<thTH>กูลคลุ้มคลั่ง</thTH>
+		<zhCN>食尸鬼狂暴</zhCN>
+		<zhTW>食屍鬼狂亂</zhTW>
+	</Tag>
+	<Tag enumID="184" name="CARDTEXT" type="LocString">
+		<deDE>&lt;b&gt;Heldenfähigkeit&lt;/b&gt;
+Ruft einen Ghul (2/1) mit &lt;b&gt;Ansturm&lt;/b&gt; herbei. Er stirbt am Ende des Zuges.</deDE>
+		<enUS>[x]&lt;b&gt;Hero Power&lt;/b&gt;
+Summon a 2/1 Ghoul
+with &lt;b&gt;Charge&lt;/b&gt;. It dies at
+end of turn.</enUS>
+		<esES>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Invoca un necrófago 2/1 con &lt;b&gt;Cargar&lt;/b&gt;. Muere al final del turno.</esES>
+		<esMX>&lt;b&gt;Poder de héroe&lt;/b&gt;
+Invoca un Necrófago 2/1 con &lt;b&gt;Carga&lt;/b&gt;. Muere al final del turno.</esMX>
+		<frFR>&lt;b&gt;Pouvoir héroïque&lt;/b&gt;
+Invoque une goule_2/1 avec &lt;b&gt;Charge&lt;/b&gt;, qui meurt à la_fin_du_tour.</frFR>
+		<itIT>&lt;b&gt;Potere Eroe&lt;/b&gt;
+Evoca un Ghoul 2/1 con &lt;b&gt;Carica&lt;/b&gt; che muore alla fine del turno.</itIT>
+		<jaJP>[x]&lt;b&gt;ヒーローパワー&lt;/b&gt;
+&lt;b&gt;突撃&lt;/b&gt;を持つ2/1の
+グールを1体召喚する。
+それはターン終了時に死ぬ。</jaJP>
+		<koKR>&lt;b&gt;영웅 능력&lt;/b&gt;
+&lt;b&gt;돌진&lt;/b&gt; 능력이 있는 2/1
+구울을 소환합니다.
+턴이 끝날 때 죽습니다.</koKR>
+		<plPL>&lt;b&gt;Moc specjalna&lt;/b&gt;
+Przyzwij Ghula_2/1_z_&lt;b&gt;Szarżą&lt;/b&gt;. Ginie_na_koniec_tury.</plPL>
+		<ptBR>&lt;b&gt;Poder Heroico&lt;/b&gt;
+Evoque um Carniçal 2/1 com &lt;b&gt;Investida&lt;/b&gt;. Ele morre no final do turno.</ptBR>
+		<ruRU>&lt;b&gt;Сила героя&lt;/b&gt;
+Призывает вурдалака 2/1 с_&lt;b&gt;«Рывком»&lt;/b&gt;. В конце хода
+он погибает.</ruRU>
+		<thTH>&lt;b&gt;พลังฮีโร่&lt;/b&gt; เรียกกูล_2/1_ที่มี_&lt;b&gt;บุกทะลวง&lt;/b&gt; มันตายเมื่อจบเทิร์น</thTH>
+		<zhCN>&lt;b&gt;英雄技能&lt;/b&gt;
+召唤一个2/1并具有&lt;b&gt;冲锋&lt;/b&gt;的食尸鬼。它会在回合结束时死亡。</zhCN>
+		<zhTW>&lt;b&gt;英雄能力&lt;/b&gt;/n召喚一個有&lt;b&gt;衝鋒&lt;/b&gt;的2/1食屍鬼。其在回合結束時死亡</zhTW>
+	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Studio Hive</Tag>
+	<Tag enumID="48" name="COST" type="Int" value="2"/>
+	<Tag enumID="183" name="CARD_SET" type="Int" value="2"/>
+	<Tag enumID="199" name="CLASS" type="Int" value="1"/>
+	<Tag enumID="201" name="FACTION" type="Int" value="3"/>
+	<Tag enumID="202" name="CARDTYPE" type="Int" value="10"/>
+	<ReferencedTag enumID="197" name="CHARGE" type="Int" value="1"/>
 </Entity>
 <Entity CardID="HERO_11bv" ID="134978" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -590422,7 +591874,7 @@ Evoque um Carniçal 2/1 com &lt;b&gt;Investida&lt;/b&gt;. Ele morre no final do 
 		<ptBR>Lana'thel Steampunk</ptBR>
 		<ruRU>Стимпанковская Лана'тель</ruRU>
 		<thTH>ลานาเธลสตีมพังค์</thTH>
-		<zhCN>蒸汽朋克兰纳瑟尔</zhCN>
+		<zhCN>蒸汽朋克兰娜瑟尔</zhCN>
 		<zhTW>蒸汽龐克菈娜薩爾</zhTW>
 	</Tag>
 	<Tag enumID="342" name="ARTISTNAME" type="String">Ivo Campelo da Silva</Tag>
@@ -608914,7 +610366,7 @@ _casts twice when played.</enUS>
 		<frFR>Se lance deux fois.</frFR>
 		<itIT>Viene lanciata
 due volte.</itIT>
-		<jaJP>2回使用される。</jaJP>
+		<jaJP>2回使用された。</jaJP>
 		<koKR>2번 시전됨</koKR>
 		<plPL>Rzucane dwukrotnie.</plPL>
 		<ptBR>Lançado duas vezes.</ptBR>
@@ -612509,6 +613961,7 @@ la tua mano non è piena.</itIT>
 	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 	<Tag enumID="2936" name="1" type="Int" value="1"/>
 	<Tag enumID="4818" name="1" type="Int" value="1"/>
+	<Tag enumID="5033" name="BANNED_IN_FREE_TAVERN_BRAWL" type="Int" value="1"/>
 </Entity>
 <Entity CardID="JAIL_430e1" ID="126380" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -617126,7 +618579,7 @@ custam (1) a menos.</ptBR>
 	<Tag enumID="203" name="RARITY" type="Int" value="5"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag enumID="968" name="START_OF_GAME_KEYWORD" type="Int" value="1"/>
-	<Tag enumID="2105" name="1" type="Int" value="1"/>
+	<Tag enumID="2105" name="BANNED_IN_WILD" type="Int" value="1"/>
 	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
 	<Tag enumID="2936" name="1" type="Int" value="1"/>
 	<Tag enumID="4818" name="1" type="Int" value="1"/>
@@ -618596,7 +620049,6 @@ Se è vuoto, ottiene invece +4/+4.</itIT>
 	<Tag enumID="47" name="ATK" type="Int" value="2"/>
 	<Tag enumID="48" name="COST" type="Int" value="3"/>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1988"/>
-	<Tag enumID="190" name="TAUNT" type="Int" value="1"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="14"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
 	<Tag enumID="203" name="RARITY" type="Int" value="4"/>
@@ -623696,6 +625148,7 @@ Obtainable when available in &lt;i&gt;Darkmoon Faire Treasures&lt;/i&gt;.</enUS>
 可在&lt;i&gt;暗月宝藏&lt;/i&gt;活动期间获得。</zhCN>
 		<zhTW>在對手沒有手下的情況下將其擊殺，這枚幸運幣就會放到你的手中。於&lt;i&gt;暗月馬戲團寶藏&lt;/i&gt;上架時可獲得。</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Tanamaes Leejierasaes</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1988"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -694430,6 +695883,7 @@ Purchasable when available in the shop.</enUS>
 可以在上架期间在商店购买。</zhCN>
 		<zhTW>我族因何而戰？因為好玩啊！於商店上架時可購買取得。</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Yewon Park</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1994"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -847662,7 +849116,6 @@ ao herói inimigo.</ptBR>
 	<Tag enumID="192" name="SPELLPOWER" type="Int" value="1"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
-	<Tag enumID="217" name="DEATHRATTLE" type="Int" value="1"/>
 	<Tag enumID="858" name="54259" type="Int" value="54259"/>
 	<Tag enumID="1107" name="HIDE_WATERMARK" type="Int" value="1"/>
 </Entity>
@@ -954242,23 +955695,30 @@ Ostrze 5/2.</plPL>
 		<zhTW>死靈法術</zhTW>
 	</Tag>
 	<Tag enumID="184" name="CARDTEXT" type="LocString">
-		<deDE>Erhaltet einen zufälligen Naxxramas-Diener auf die Hand.</deDE>
-		<enUS>Add a random Naxxramas minion to your hand.</enUS>
-		<esES>[x]Añade un esbirro aleatorio
-de Naxxramas a tu mano.</esES>
-		<esMX>Agrega un esbirro aleatorio de Naxxramas a tu mano.</esMX>
-		<frFR>Ajoute un serviteur de Naxxramas aléatoire dans votre main.</frFR>
-		<itIT>Mette nella tua mano un servitore casuale di Naxxramas.</itIT>
-		<jaJP>[x]ナクスラーマスのランダム
-なミニオン1体を自分の
-手札に追加する。</jaJP>
-		<koKR>무작위 낙스라마스 하수인을 내 손으로 가져옵니다.</koKR>
-		<plPL>Dodaj do twojej ręki losowego stronnika z Naxxramas.</plPL>
-		<ptBR>Adicione um lacaio aleatório de Naxxramas à sua mão.</ptBR>
-		<ruRU>Вы кладете в руку случайное существо из Наксрамаса.</ruRU>
-		<thTH>สุ่มเพิ่มมินเนี่ยน Naxxramas หนึ่งใบในมือคุณ</thTH>
-		<zhCN>随机将一张“纳克萨玛斯”的随从牌置入你的手牌。</zhCN>
-		<zhTW>放一張隨機的納克薩瑪斯手下到你的手中</zhTW>
+		<deDE>Erhaltet einen zufälligen_Naxxramas-Diener auf die Hand.
+Er kostet (3)_weniger.</deDE>
+		<enUS>Add a random Naxxramas minion to your hand. It costs (3) less.</enUS>
+		<esES>Añade un esbirro aleatorio de Naxxramas a tu mano. Cuesta_(3)_cristales_menos.</esES>
+		<esMX>Agrega un esbirro aleatorio de Naxxramas a tu mano. Cuesta (3)_menos.</esMX>
+		<frFR>Ajoute un serviteur de Naxxramas aléatoire dans votre main. Il coûte (3) cristaux de moins.</frFR>
+		<itIT>Mette nella tua mano un servitore casuale di Naxxramas. Costa (3) in meno.</itIT>
+		<jaJP>[x]自分の手札にランダムな
+ナクスラーマスの
+ミニオン1体を追加する。
+そのミニオンの
+コストは(3)減る。</jaJP>
+		<koKR>무작위 낙스라마스 하수인을 내 손으로 가져옵니다.
+그 하수인의 비용이(3) 감소합니다.</koKR>
+		<plPL>Dodaj losowego stronnika_z_Naxxramas do_twojej_ręki. Kosztuje_(3)_mniej.</plPL>
+		<ptBR>Adicione um lacaio aleatório de Naxxramas à
+sua mão. Ele custa (3) a menos.</ptBR>
+		<ruRU>Вы кладете в руку
+случайное существо
+из Наксрамаса. Оно
+стоит на (3) меньше.</ruRU>
+		<thTH>สุ่มเพิ่มมินเนี่ยน Naxxramas หนึ่งใบในมือคุณ มันมี[b]ค่าร่ายลดลง (3)</thTH>
+		<zhCN>随机将一张“纳克萨玛斯”的随从牌置入你的手牌。其法力值消耗减少（3）点。</zhCN>
+		<zhTW>放一張隨機納克薩瑪斯手下到你的手中。其消耗減少(3)</zhTW>
 	</Tag>
 	<Tag enumID="48" name="COST" type="Int" value="2"/>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="18"/>
@@ -995315,7 +996775,7 @@ due volte.</itIT>
 		<frFR>Se lance deux fois.</frFR>
 		<itIT>Viene lanciata
 due volte.</itIT>
-		<jaJP>2回使用される。</jaJP>
+		<jaJP>2回使用された。</jaJP>
 		<koKR>2번 시전됨</koKR>
 		<plPL>Rzucane dwukrotnie.</plPL>
 		<ptBR>Lançado duas vezes.</ptBR>
@@ -1004232,6 +1005692,7 @@ Obtainable when available in &lt;i&gt;Darkmoon Faire Treasures&lt;/i&gt;.</enUS>
 可在&lt;i&gt;暗月宝藏&lt;/i&gt;活动期间获得。</zhCN>
 		<zhTW>無限金幣漏洞。工程師該加班了。於&lt;i&gt;暗月馬戲團寶藏&lt;/i&gt;上架時可獲得。</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Studio Hive</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1957"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -1005063,6 +1006524,7 @@ Obtainable by participating in a special event.</enUS>
 参与特殊活动以获得该奖励。</zhCN>
 		<zhTW>時間就是金錢，朋友！透過參加特殊活動取得。</zhTW>
 	</Tag>
+	<Tag enumID="342" name="ARTISTNAME" type="String">Studio Hive</Tag>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1957"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="5"/>
@@ -1006767,6 +1008229,7 @@ _существа неполное_здоровье.</ruRU>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1952"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="12"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="6"/>
+	<Tag enumID="212" name="ENRAGED" type="Int" value="1"/>
 </Entity>
 <Entity CardID="TLC_101t" ID="122797" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
@@ -1007345,7 +1008808,7 @@ un Elemental, inflige 3 de daño_a_un_enemigo_aleatorio.</esMX>
 		<frFR>Une fois que vous avez invoqué un Élémentaire, inflige 3_points de dégâts à un personnage adverse aléatoire.</frFR>
 		<itIT>Dopo che è stato evocato un Elementale sotto il tuo controllo, infligge 3 danni a un nemico casuale.</itIT>
 		<jaJP>[x]自分がエレメンタルを
-召喚した後
+1体召喚した後
 ランダムな敵1体に
 _______3ダメージを与える。__</jaJP>
 		<koKR>내가 정령을 소환한 후에, 무작위 적에게 피해를 3 줍니다.</koKR>
@@ -1010138,8 +1011601,8 @@ atacar e matar outro lacaio, receba uma cópia dele.</ptBR>
 		<itIT>&lt;b&gt;Rantolo di Morte:&lt;/b&gt;&amp; infligge 2 danni suddivisi casualmente tra i nemici.</itIT>
 		<jaJP>[x]&lt;b&gt;断末魔:&lt;/b&gt;&amp;
 合計2ダメージを
-全ての敵に
-ランダムに振り分ける。</jaJP>
+全ての敵にランダムに
+振り分ける。</jaJP>
 		<koKR>&lt;b&gt;죽음의 메아리&lt;/b&gt;:&amp; 모든 적에게 2의 피해를 무작위로 나누어 입힙니다.</koKR>
 		<plPL>&lt;b&gt;Agonia:&lt;/b&gt;&amp; rozdziel losowo 2_pkt._obrażeń między wszystkich wrogów.</plPL>
 		<ptBR>&lt;b&gt;Último Suspiro:&lt;/b&gt;&amp; Cause 2 de dano dividido aleatoriamente entre todos os inimigos.</ptBR>
@@ -1020970,7 +1022433,7 @@ de coste 4 y le otorga &lt;b&gt;Provocar&lt;/b&gt;.
 		<ptBR>&lt;b&gt;Missão:&lt;/b&gt; Lance 6 feitiços_Sagrados.
 &lt;b&gt;Recompensa:&lt;/b&gt; Sopro de Vida. &lt;b&gt;Missão:&lt;/b&gt; Lance 6 feitiços de Sombra. &lt;b&gt;Recompensa:&lt;/b&gt;_Toque_da_Morte.</ptBR>
 		<ruRU>[x]&lt;b&gt;Задача:&lt;/b&gt; примените 6 заклинаний
-Света. &lt;b&gt;Награда:&lt;/b&gt; «Дыхание жизни».
+Света. &lt;b&gt;Награда:&lt;/b&gt; «Дыхание Жизни».
 &lt;b&gt;Задача: &lt;/b&gt;примените 6 заклинаний
 Тьмы. &lt;b&gt;Награда: &lt;/b&gt;«Касание Смерти».</ruRU>
 		<thTH>&lt;b&gt;เควสต์:&lt;/b&gt;_ร่ายเวทมนตร์ศักดิ์สิทธิ์ 6_ใบ_&lt;b&gt;รางวัล:&lt;/b&gt;_ลมหายใจของชีวิต &lt;b&gt;เควสต์:&lt;/b&gt;_ร่ายเวทมนตร์ความมืด 6_ใบ_&lt;b&gt;รางวัล:&lt;/b&gt;_สัมผัสมรณะ</thTH>
@@ -1091048,12 +1092511,12 @@ spell school you've cast this game!)&lt;/i&gt;</enUS>
 	<Tag enumID="48" name="COST" type="Int" value="6"/>
 	<Tag enumID="114" name="ELITE" type="Int" value="1"/>
 	<Tag enumID="183" name="CARD_SET" type="Int" value="1858"/>
+	<Tag enumID="192" name="SPELLPOWER" type="Int" value="1"/>
 	<Tag enumID="199" name="CLASS" type="Int" value="4"/>
 	<Tag enumID="202" name="CARDTYPE" type="Int" value="4"/>
 	<Tag enumID="203" name="RARITY" type="Int" value="5"/>
 	<Tag enumID="321" name="COLLECTIBLE" type="Int" value="1"/>
 	<Tag enumID="2589" name="HAS_SIGNATURE_QUALITY" type="Int" value="1"/>
-	<ReferencedTag enumID="192" name="SPELLPOWER" type="Int" value="1"/>
 </Entity>
 <Entity CardID="TTN_075" ID="96903" version="2">
 	<Tag enumID="185" name="CARDNAME" type="LocString">
